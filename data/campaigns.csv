@@ -1,0 +1,11 @@
+campaign_id,campaign_name,channel,channel_group,objective,start_date,end_date
+1,Google Search - Brand Keywords,Google Ads,Paid Search,Conversion,2026-01-01,2026-03-31
+2,Google Search - Non Brand,Google Ads,Paid Search,Acquisition,2026-01-01,2026-03-31
+3,Facebook Prospecting,Facebook Ads,Paid Social,Acquisition,2026-01-01,2026-03-31
+4,Instagram Retargeting,Instagram Ads,Paid Social,Retargeting,2026-01-01,2026-03-31
+5,Email Winback,Email,Owned,Retention,2026-01-01,2026-03-31
+6,Referral Rewards,Referral,Referral,Acquisition,2026-01-01,2026-03-31
+7,TikTok Awareness,TikTok Ads,Paid Social,Awareness,2026-01-01,2026-03-31
+8,LinkedIn B2B Trial,LinkedIn Ads,Paid Social,Acquisition,2026-01-01,2026-03-31
+9,Organic Search,Organic,Organic,Acquisition,2026-01-01,2026-03-31
+10,Direct Traffic,Direct,Direct,Acquisition,2026-01-01,2026-03-31

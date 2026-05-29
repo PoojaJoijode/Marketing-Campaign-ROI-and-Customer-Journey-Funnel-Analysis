@@ -1,0 +1,19 @@
+Page,Visual,Table,Fields,Purpose
+Executive ROI Overview,KPI Card,Campaign ROI Summary,Total Spend,Show total marketing investment
+Executive ROI Overview,KPI Card,Campaign ROI Summary,Total Revenue,Show campaign-attributed revenue
+Executive ROI Overview,KPI Card,Campaign ROI Summary,ROAS,Show return on ad spend
+Executive ROI Overview,KPI Card,Campaign ROI Summary,CAC,Show cost per acquired customer/order
+Executive ROI Overview,Bar Chart,Channel ROI Summary,channel and revenue,Compare revenue by channel
+Executive ROI Overview,Bar Chart,Channel ROI Summary,channel and spend,Compare spend by channel
+Executive ROI Overview,Scatter Plot,Campaign ROI Summary,total_spend and total_revenue by campaign_name,Find efficient and inefficient campaigns
+Customer Journey Funnel,Funnel Chart,Funnel by Campaign,funnel stage and users,Show user movement through funnel
+Customer Journey Funnel,Bar Chart,Funnel by Campaign,campaign_name and conversion_rate,Compare campaign conversion performance
+Customer Journey Funnel,Matrix,Funnel by Campaign,campaign_name channel users orders conversion_rate,Show detailed funnel table
+Campaign ROI and Budget,Bar Chart,Campaign ROI Summary,campaign_name and roas,Rank campaigns by ROAS
+Campaign ROI and Budget,Bar Chart,Campaign ROI Summary,campaign_name and cac,Identify expensive campaigns
+Campaign ROI and Budget,Table,Budget Recommendation,campaign_name channel roas cac recommendation,Support budget decisions
+Campaign ROI and Budget,Scatter Plot,Budget Recommendation,total_spend and roas by campaign_name,Compare spend efficiency
+Segment Performance,Bar Chart,Segment Performance,segment and revenue,Identify best revenue segments
+Segment Performance,Bar Chart,Segment Performance,segment and orders,Identify ordering segments
+Segment Performance,Matrix,Segment Performance,segment channel revenue orders roas cac,Segment detail
+Segment Performance,Tree Map,Segment Performance,segment and revenue,Show revenue share

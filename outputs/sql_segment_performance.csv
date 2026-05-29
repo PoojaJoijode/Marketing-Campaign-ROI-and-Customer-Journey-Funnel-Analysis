@@ -1,0 +1,7 @@
+target_segment,product_category,total_events,visitors,purchaser_users,orders,revenue,conversion_rate_pct,average_order_value
+Unknown,Electronics,120094,77428,5660,5660,743969.81,7.31,131.44
+Unknown,Subscription,161007,103718,7621,7621,610146.25,7.35,80.06
+Unknown,Home Office,107137,69158,4993,4993,559026.93,7.22,111.96
+Unknown,Learning,106372,68633,5045,5045,448504.14,7.35,88.9
+Unknown,Fitness,86224,55635,4097,4097,287033.94,7.36,70.06
+Unknown,Beauty,86544,55761,4037,4037,206713.87,7.24,51.2

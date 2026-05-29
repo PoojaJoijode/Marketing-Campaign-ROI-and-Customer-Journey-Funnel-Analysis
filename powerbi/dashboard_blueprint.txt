@@ -1,0 +1,80 @@
+
+Power BI Dashboard Blueprint
+============================
+
+Page 1: Executive Overview
+--------------------------
+Goal: Show whether marketing spend is generating profitable revenue.
+
+KPI Cards:
+- Total Spend
+- Total Revenue
+- Total Orders
+- ROI %
+- ROAS
+- CAC
+- Overall Conversion %
+
+Charts:
+- Bar chart: Revenue by Channel
+- Bar chart: Spend by Channel
+- Bar chart: ROAS by Campaign
+- Line chart: Monthly Revenue vs Spend
+- Table: Campaign Name, Spend, Revenue, Orders, CAC, ROAS, ROI %
+
+Slicers:
+- Date
+- Channel
+- Campaign
+- Device
+- Location
+- Product Category
+
+
+Page 2: Funnel Analysis
+-----------------------
+Goal: Show where users drop off.
+
+Visuals:
+- Funnel visual: Visit → Signup → Add_to_Cart → Purchase
+- Matrix: Channel x Funnel Stage conversion rates
+- Bar chart: Overall Conversion % by Channel
+- Bar chart: Drop-off % by Funnel Stage
+- Bar chart: Cart to Purchase Drop-off % by Device
+
+Key question:
+Where is the biggest leakage point?
+
+
+Page 3: Segmentation Deep Dive
+------------------------------
+Goal: Explain which user segments perform best or worst.
+
+Visuals:
+- Conversion % by Device
+- Conversion % by Location
+- Conversion % by Traffic Source / Channel
+- Revenue by Product Category
+- Heatmap-style matrix: Channel by Device with conversion rate
+
+Key question:
+Which segment should the company optimize first?
+
+
+Page 4: Budget Recommendation
+-----------------------------
+Goal: Tell leadership what to do next.
+
+Visuals:
+- Campaign recommendation table:
+  Campaign, Channel, Spend, Revenue, ROAS, ROI %, Recommendation
+- Bar chart: Current Spend vs Recommended Spend
+- Bar chart: Expected Profit Lift by Campaign
+- Text box: Top 5 business recommendations
+
+Example Recommendations:
+1. Increase Referral Rewards and Email Winback budget because both show high ROAS and low CAC.
+2. Reduce TikTok Awareness spend because traffic volume is high but purchase conversion is weak.
+3. Fix mobile checkout because mobile users show the highest add-to-cart to purchase drop-off.
+4. Retarget users who sign up but do not add products to cart within 24 hours.
+5. Test stronger CTA placement on signup success and product listing pages.

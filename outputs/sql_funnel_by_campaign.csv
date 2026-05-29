@@ -1,0 +1,11 @@
+campaign_id,campaign_name,channel,target_segment,total_events,visitors,sessions,awareness_users,click_users,product_view_users,cart_users,checkout_users,purchaser_users,orders,revenue,awareness_to_click_rate_pct,click_to_product_view_rate_pct,product_view_to_cart_rate_pct,cart_to_purchase_rate_pct,visitor_to_purchase_rate_pct
+5,Email Winback,Email,Unknown,98396,54392,54392,54392,0,0,13241,0,7366,7366,670012.28,0.0,,,55.63,13.54
+6,Referral Rewards,Referral,Unknown,70633,37315,37315,37315,0,0,10027,0,5922,5922,542056.24,0.0,,,59.06,15.87
+9,Organic Search,Organic,Unknown,98832,61990,61990,61990,0,0,10493,0,4827,4827,437632.5,0.0,,,46.0,7.79
+10,Direct Traffic,Direct,Unknown,62863,38118,38118,38118,0,0,7213,0,3562,3562,326170.2,0.0,,,49.38,9.34
+1,Google Search - Brand Keywords,Google Ads,Unknown,88456,58879,58879,58879,0,0,8220,0,3512,3512,316814.77,0.0,,,42.73,5.96
+2,Google Search - Non Brand,Google Ads,Unknown,87530,58299,58299,58299,0,0,8119,0,3452,3452,310267.62,0.0,,,42.52,5.92
+4,Instagram Retargeting,Instagram Ads,Unknown,49877,35201,35201,35201,0,0,3810,0,1373,1373,124290.6,0.0,,,36.04,3.9
+3,Facebook Prospecting,Facebook Ads,Unknown,54666,41626,41626,41626,0,0,3103,0,854,854,75449.27,0.0,,,27.52,2.05
+7,TikTok Awareness,TikTok Ads,Unknown,42788,34699,34699,34699,0,0,1584,0,319,319,29172.34,0.0,,,20.14,0.92
+8,LinkedIn B2B Trial,LinkedIn Ads,Unknown,13337,9814,9814,9814,0,0,797,0,266,266,23529.12,0.0,,,33.38,2.71

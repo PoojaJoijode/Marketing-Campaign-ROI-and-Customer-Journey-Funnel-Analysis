@@ -1,0 +1,81 @@
+
+Power BI DAX Measures
+=====================
+
+Total Spend =
+SUM(daily_campaign_spend[spend])
+
+Total Revenue =
+SUM(orders[revenue])
+
+Total Orders =
+DISTINCTCOUNT(orders[order_id])
+
+Total Visitors =
+CALCULATE(
+    DISTINCTCOUNT(events[user_id]),
+    events[event_type] = "Visit"
+)
+
+Total Signups =
+CALCULATE(
+    DISTINCTCOUNT(events[user_id]),
+    events[event_type] = "Signup"
+)
+
+Total Add To Carts =
+CALCULATE(
+    DISTINCTCOUNT(events[user_id]),
+    events[event_type] = "Add_to_Cart"
+)
+
+Total Purchases =
+CALCULATE(
+    DISTINCTCOUNT(events[user_id]),
+    events[event_type] = "Purchase"
+)
+
+Visit to Signup % =
+DIVIDE([Total Signups], [Total Visitors])
+
+Signup to Cart % =
+DIVIDE([Total Add To Carts], [Total Signups])
+
+Cart to Purchase % =
+DIVIDE([Total Purchases], [Total Add To Carts])
+
+Overall Conversion % =
+DIVIDE([Total Purchases], [Total Visitors])
+
+Visit to Signup Drop-off % =
+1 - [Visit to Signup %]
+
+Signup to Cart Drop-off % =
+1 - [Signup to Cart %]
+
+Cart to Purchase Drop-off % =
+1 - [Cart to Purchase %]
+
+CAC =
+DIVIDE([Total Spend], DISTINCTCOUNT(orders[user_id]))
+
+Cost Per Purchase =
+DIVIDE([Total Spend], [Total Orders])
+
+ROAS =
+DIVIDE([Total Revenue], [Total Spend])
+
+ROI % =
+DIVIDE([Total Revenue] - [Total Spend], [Total Spend])
+
+Profit =
+[Total Revenue] - [Total Spend]
+
+CTR % =
+DIVIDE(SUM(daily_campaign_spend[clicks]), SUM(daily_campaign_spend[impressions]))
+
+CPC =
+DIVIDE([Total Spend], SUM(daily_campaign_spend[clicks]))
+
+AOV =
+DIVIDE([Total Revenue], [Total Orders])

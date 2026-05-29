@@ -1,0 +1,19 @@
+# Local database files
+*.duckdb
+*.db
+*.sqlite
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Power BI temporary files
+*.tmp
+~$*
+
+# OS files
+.DS_Store
+Thumbs.db

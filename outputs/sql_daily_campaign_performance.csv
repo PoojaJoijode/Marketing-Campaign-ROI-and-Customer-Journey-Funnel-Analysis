@@ -1,0 +1,911 @@
+activity_date,campaign_id,campaign_name,channel,total_events,visitors,sessions,purchaser_users,orders,revenue,conversion_rate_pct
+2026-01-01,1,Google Search - Brand Keywords,Google Ads,911,606,606,30,30,2958.89,4.95
+2026-01-01,10,Direct Traffic,Direct,751,481,481,30,30,2680.46,6.24
+2026-01-01,2,Google Search - Non Brand,Google Ads,844,573,573,30,30,2909.37,5.24
+2026-01-01,3,Facebook Prospecting,Facebook Ads,572,458,458,5,5,339.09,1.09
+2026-01-01,4,Instagram Retargeting,Instagram Ads,655,447,447,26,26,2099.98,5.82
+2026-01-01,5,Email Winback,Email,1403,819,819,76,76,6390.68,9.28
+2026-01-01,6,Referral Rewards,Referral,736,428,428,44,44,3797.29,10.28
+2026-01-01,7,TikTok Awareness,TikTok Ads,541,460,460,5,5,607.72,1.09
+2026-01-01,8,LinkedIn B2B Trial,LinkedIn Ads,185,136,136,5,5,410.45,3.68
+2026-01-01,9,Organic Search,Organic,1061,670,670,45,45,4127.58,6.72
+2026-01-02,1,Google Search - Brand Keywords,Google Ads,1059,712,712,39,39,3264.81,5.48
+2026-01-02,10,Direct Traffic,Direct,655,412,412,45,45,4601.83,10.92
+2026-01-02,2,Google Search - Non Brand,Google Ads,839,573,573,32,32,2480.36,5.58
+2026-01-02,3,Facebook Prospecting,Facebook Ads,454,354,354,8,8,718.98,2.26
+2026-01-02,4,Instagram Retargeting,Instagram Ads,562,418,418,12,12,952.95,2.87
+2026-01-02,5,Email Winback,Email,932,538,538,68,68,5697.95,12.64
+2026-01-02,6,Referral Rewards,Referral,744,418,418,55,55,5460.73,13.16
+2026-01-02,7,TikTok Awareness,TikTok Ads,470,391,391,1,1,64.43,0.26
+2026-01-02,8,LinkedIn B2B Trial,LinkedIn Ads,110,86,86,4,4,406.47,4.65
+2026-01-02,9,Organic Search,Organic,821,512,512,53,53,5120.62,10.35
+2026-01-03,1,Google Search - Brand Keywords,Google Ads,638,415,415,28,28,2894.62,6.75
+2026-01-03,10,Direct Traffic,Direct,658,416,416,39,39,2784.63,9.38
+2026-01-03,2,Google Search - Non Brand,Google Ads,993,673,673,39,39,3274.02,5.79
+2026-01-03,3,Facebook Prospecting,Facebook Ads,440,342,342,8,8,701.71,2.34
+2026-01-03,4,Instagram Retargeting,Instagram Ads,387,290,290,10,10,1097.09,3.45
+2026-01-03,5,Email Winback,Email,893,517,517,64,64,6032.12,12.38
+2026-01-03,6,Referral Rewards,Referral,769,408,408,73,73,6268.64,17.89
+2026-01-03,7,TikTok Awareness,TikTok Ads,452,351,351,6,6,602.98,1.71
+2026-01-03,8,LinkedIn B2B Trial,LinkedIn Ads,110,87,87,1,1,62.02,1.15
+2026-01-03,9,Organic Search,Organic,849,540,540,36,36,3274.64,6.67
+2026-01-04,1,Google Search - Brand Keywords,Google Ads,925,640,640,39,39,3303.11,6.09
+2026-01-04,10,Direct Traffic,Direct,800,506,506,44,44,3947.84,8.7
+2026-01-04,2,Google Search - Non Brand,Google Ads,664,475,475,32,32,2384.1,6.74
+2026-01-04,3,Facebook Prospecting,Facebook Ads,338,270,270,2,2,158.11,0.74
+2026-01-04,4,Instagram Retargeting,Instagram Ads,422,307,307,6,6,562.56,1.95
+2026-01-04,5,Email Winback,Email,984,561,561,67,67,6360.58,11.94
+2026-01-04,6,Referral Rewards,Referral,608,336,336,54,54,4807.06,16.07
+2026-01-04,7,TikTok Awareness,TikTok Ads,379,307,307,5,5,382.06,1.63
+2026-01-04,8,LinkedIn B2B Trial,LinkedIn Ads,95,71,71,3,3,464.26,4.23
+2026-01-04,9,Organic Search,Organic,843,559,559,51,51,4719.08,9.12
+2026-01-05,1,Google Search - Brand Keywords,Google Ads,1110,751,751,38,38,3346.88,5.06
+2026-01-05,10,Direct Traffic,Direct,943,578,578,53,53,5267.86,9.17
+2026-01-05,2,Google Search - Non Brand,Google Ads,1368,930,930,52,52,4750.46,5.59
+2026-01-05,3,Facebook Prospecting,Facebook Ads,651,506,506,7,7,755.3,1.38
+2026-01-05,4,Instagram Retargeting,Instagram Ads,475,338,338,8,8,895.43,2.37
+2026-01-05,5,Email Winback,Email,1318,741,741,96,96,8762.37,12.96
+2026-01-05,6,Referral Rewards,Referral,839,443,443,75,75,6620.21,16.93
+2026-01-05,7,TikTok Awareness,TikTok Ads,912,751,751,8,8,753.01,1.07
+2026-01-05,8,LinkedIn B2B Trial,LinkedIn Ads,109,82,82,0,0,0.0,0.0
+2026-01-05,9,Organic Search,Organic,1024,665,665,41,41,3801.93,6.17
+2026-01-06,1,Google Search - Brand Keywords,Google Ads,953,649,649,40,40,3595.19,6.16
+2026-01-06,10,Direct Traffic,Direct,715,439,439,38,38,3842.13,8.66
+2026-01-06,2,Google Search - Non Brand,Google Ads,998,674,674,47,47,3901.88,6.97
+2026-01-06,3,Facebook Prospecting,Facebook Ads,854,664,664,7,7,585.95,1.05
+2026-01-06,4,Instagram Retargeting,Instagram Ads,453,317,317,13,13,1052.05,4.1
+2026-01-06,5,Email Winback,Email,1319,736,736,94,94,8518.72,12.77
+2026-01-06,6,Referral Rewards,Referral,791,472,472,68,68,6527.64,14.41
+2026-01-06,7,TikTok Awareness,TikTok Ads,518,422,422,2,2,229.45,0.47
+2026-01-06,8,LinkedIn B2B Trial,LinkedIn Ads,171,127,127,4,4,397.8,3.15
+2026-01-06,9,Organic Search,Organic,990,671,671,34,34,3265.78,5.07
+2026-01-07,1,Google Search - Brand Keywords,Google Ads,1269,891,891,48,48,4326.21,5.39
+2026-01-07,10,Direct Traffic,Direct,596,357,357,43,43,3722.8,12.04
+2026-01-07,2,Google Search - Non Brand,Google Ads,1323,908,908,48,48,4334.63,5.29
+2026-01-07,3,Facebook Prospecting,Facebook Ads,589,442,442,13,13,1210.17,2.94
+2026-01-07,4,Instagram Retargeting,Instagram Ads,866,619,619,22,22,2251.92,3.55
+2026-01-07,5,Email Winback,Email,1253,736,736,91,91,8374.75,12.36
+2026-01-07,6,Referral Rewards,Referral,851,470,470,64,64,6571.8,13.62
+2026-01-07,7,TikTok Awareness,TikTok Ads,557,455,455,6,6,479.16,1.32
+2026-01-07,8,LinkedIn B2B Trial,LinkedIn Ads,204,158,158,1,1,135.29,0.63
+2026-01-07,9,Organic Search,Organic,960,619,619,47,47,4071.79,7.59
+2026-01-08,1,Google Search - Brand Keywords,Google Ads,931,639,639,36,36,3298.57,5.63
+2026-01-08,10,Direct Traffic,Direct,580,385,385,24,24,2535.83,6.23
+2026-01-08,2,Google Search - Non Brand,Google Ads,999,685,685,39,39,3528.07,5.69
+2026-01-08,3,Facebook Prospecting,Facebook Ads,842,646,646,10,10,864.88,1.55
+2026-01-08,4,Instagram Retargeting,Instagram Ads,571,390,390,23,23,1902.08,5.9
+2026-01-08,5,Email Winback,Email,1044,596,596,94,94,9268.92,15.77
+2026-01-08,6,Referral Rewards,Referral,1161,634,634,90,90,7975.25,14.2
+2026-01-08,7,TikTok Awareness,TikTok Ads,423,363,363,2,2,131.19,0.55
+2026-01-08,8,LinkedIn B2B Trial,LinkedIn Ads,175,136,136,2,2,205.85,1.47
+2026-01-08,9,Organic Search,Organic,1172,754,754,54,54,4913.8,7.16
+2026-01-09,1,Google Search - Brand Keywords,Google Ads,755,523,523,38,38,3685.03,7.27
+2026-01-09,10,Direct Traffic,Direct,681,408,408,45,45,4234.71,11.03
+2026-01-09,2,Google Search - Non Brand,Google Ads,898,618,618,28,28,2534.7,4.53
+2026-01-09,3,Facebook Prospecting,Facebook Ads,547,425,425,8,8,710.43,1.88
+2026-01-09,4,Instagram Retargeting,Instagram Ads,408,290,290,13,13,1086.23,4.48
+2026-01-09,5,Email Winback,Email,903,541,541,59,59,5209.68,10.91
+2026-01-09,6,Referral Rewards,Referral,832,461,461,69,69,6707.18,14.97
+2026-01-09,7,TikTok Awareness,TikTok Ads,349,283,283,2,2,162.0,0.71
+2026-01-09,8,LinkedIn B2B Trial,LinkedIn Ads,130,100,100,3,3,312.64,3.0
+2026-01-09,9,Organic Search,Organic,1147,755,755,56,56,4934.29,7.42
+2026-01-10,1,Google Search - Brand Keywords,Google Ads,844,549,549,41,41,3868.5,7.47
+2026-01-10,10,Direct Traffic,Direct,403,257,257,23,23,2192.72,8.95
+2026-01-10,2,Google Search - Non Brand,Google Ads,1344,905,905,68,68,5757.64,7.51
+2026-01-10,3,Facebook Prospecting,Facebook Ads,417,306,306,9,9,795.47,2.94
+2026-01-10,4,Instagram Retargeting,Instagram Ads,562,404,404,20,20,1757.77,4.95
+2026-01-10,5,Email Winback,Email,963,559,559,70,70,6278.01,12.52
+2026-01-10,6,Referral Rewards,Referral,693,369,369,65,65,7014.81,17.62
+2026-01-10,7,TikTok Awareness,TikTok Ads,409,340,340,3,3,266.38,0.88
+2026-01-10,8,LinkedIn B2B Trial,LinkedIn Ads,162,120,120,4,4,291.28,3.33
+2026-01-10,9,Organic Search,Organic,954,610,610,50,50,4930.52,8.2
+2026-01-11,1,Google Search - Brand Keywords,Google Ads,851,580,580,40,40,3473.48,6.9
+2026-01-11,10,Direct Traffic,Direct,514,319,319,24,24,2179.47,7.52
+2026-01-11,2,Google Search - Non Brand,Google Ads,805,550,550,30,30,2759.6,5.45
+2026-01-11,3,Facebook Prospecting,Facebook Ads,631,470,470,13,13,1237.57,2.77
+2026-01-11,4,Instagram Retargeting,Instagram Ads,675,477,477,15,15,1559.43,3.14
+2026-01-11,5,Email Winback,Email,1201,693,693,95,95,8636.07,13.71
+2026-01-11,6,Referral Rewards,Referral,651,362,362,58,58,4731.46,16.02
+2026-01-11,7,TikTok Awareness,TikTok Ads,418,324,324,4,4,221.71,1.23
+2026-01-11,8,LinkedIn B2B Trial,LinkedIn Ads,127,96,96,1,1,39.98,1.04
+2026-01-11,9,Organic Search,Organic,1339,887,887,55,55,4848.13,6.2
+2026-01-12,1,Google Search - Brand Keywords,Google Ads,1401,952,952,49,49,4191.69,5.15
+2026-01-12,10,Direct Traffic,Direct,700,436,436,35,35,3027.22,8.03
+2026-01-12,2,Google Search - Non Brand,Google Ads,1034,683,683,51,51,4553.6,7.47
+2026-01-12,3,Facebook Prospecting,Facebook Ads,629,509,509,9,9,727.2,1.77
+2026-01-12,4,Instagram Retargeting,Instagram Ads,471,327,327,19,19,1388.47,5.81
+2026-01-12,5,Email Winback,Email,1285,733,733,106,106,8852.12,14.46
+2026-01-12,6,Referral Rewards,Referral,646,355,355,66,66,5854.87,18.59
+2026-01-12,7,TikTok Awareness,TikTok Ads,549,442,442,4,4,329.09,0.9
+2026-01-12,8,LinkedIn B2B Trial,LinkedIn Ads,171,136,136,1,1,101.28,0.74
+2026-01-12,9,Organic Search,Organic,1439,924,924,77,77,6971.9,8.33
+2026-01-13,1,Google Search - Brand Keywords,Google Ads,1139,788,788,50,50,5102.7,6.35
+2026-01-13,10,Direct Traffic,Direct,832,534,534,48,48,4178.56,8.99
+2026-01-13,2,Google Search - Non Brand,Google Ads,959,663,663,34,34,2760.37,5.13
+2026-01-13,3,Facebook Prospecting,Facebook Ads,563,437,437,6,6,432.11,1.37
+2026-01-13,4,Instagram Retargeting,Instagram Ads,603,420,420,15,15,1081.13,3.57
+2026-01-13,5,Email Winback,Email,1517,860,860,116,116,10738.6,13.49
+2026-01-13,6,Referral Rewards,Referral,1067,583,583,89,89,8412.8,15.27
+2026-01-13,7,TikTok Awareness,TikTok Ads,559,451,451,3,3,275.39,0.67
+2026-01-13,8,LinkedIn B2B Trial,LinkedIn Ads,166,111,111,3,3,277.62,2.7
+2026-01-13,9,Organic Search,Organic,895,586,586,40,40,3341.3,6.83
+2026-01-14,1,Google Search - Brand Keywords,Google Ads,797,564,564,27,27,2448.51,4.79
+2026-01-14,10,Direct Traffic,Direct,802,530,530,50,50,4574.61,9.43
+2026-01-14,2,Google Search - Non Brand,Google Ads,1330,901,901,56,56,5369.36,6.22
+2026-01-14,3,Facebook Prospecting,Facebook Ads,718,557,557,10,10,919.91,1.8
+2026-01-14,4,Instagram Retargeting,Instagram Ads,543,391,391,20,20,1869.05,5.12
+2026-01-14,5,Email Winback,Email,1278,735,735,92,92,8418.21,12.52
+2026-01-14,6,Referral Rewards,Referral,826,458,458,71,71,7020.65,15.5
+2026-01-14,7,TikTok Awareness,TikTok Ads,350,286,286,4,4,250.04,1.4
+2026-01-14,8,LinkedIn B2B Trial,LinkedIn Ads,126,97,97,4,4,247.16,4.12
+2026-01-14,9,Organic Search,Organic,1313,825,825,74,74,7074.39,8.97
+2026-01-15,1,Google Search - Brand Keywords,Google Ads,948,657,657,31,31,2611.92,4.72
+2026-01-15,10,Direct Traffic,Direct,859,537,537,50,50,4814.25,9.31
+2026-01-15,2,Google Search - Non Brand,Google Ads,739,527,527,24,24,2153.63,4.55
+2026-01-15,3,Facebook Prospecting,Facebook Ads,855,673,673,10,10,966.01,1.49
+2026-01-15,4,Instagram Retargeting,Instagram Ads,550,414,414,6,6,522.47,1.45
+2026-01-15,5,Email Winback,Email,851,489,489,72,72,7188.47,14.72
+2026-01-15,6,Referral Rewards,Referral,683,372,372,54,54,5099.39,14.52
+2026-01-15,7,TikTok Awareness,TikTok Ads,554,450,450,5,5,388.3,1.11
+2026-01-15,8,LinkedIn B2B Trial,LinkedIn Ads,203,139,139,7,7,577.68,5.04
+2026-01-15,9,Organic Search,Organic,912,594,594,52,52,4572.88,8.75
+2026-01-16,1,Google Search - Brand Keywords,Google Ads,872,589,589,38,38,3064.66,6.45
+2026-01-16,10,Direct Traffic,Direct,515,331,331,30,30,2975.0,9.06
+2026-01-16,2,Google Search - Non Brand,Google Ads,1145,771,771,38,38,3841.3,4.93
+2026-01-16,3,Facebook Prospecting,Facebook Ads,532,416,416,9,9,815.28,2.16
+2026-01-16,4,Instagram Retargeting,Instagram Ads,535,381,381,22,22,1914.9,5.77
+2026-01-16,5,Email Winback,Email,487,282,282,42,42,3733.62,14.89
+2026-01-16,6,Referral Rewards,Referral,584,311,311,57,57,5055.59,18.33
+2026-01-16,7,TikTok Awareness,TikTok Ads,433,358,358,4,4,449.51,1.12
+2026-01-16,8,LinkedIn B2B Trial,LinkedIn Ads,114,80,80,4,4,373.9,5.0
+2026-01-16,9,Organic Search,Organic,1010,620,620,47,47,3422.83,7.58
+2026-01-17,1,Google Search - Brand Keywords,Google Ads,1076,749,749,40,40,3094.81,5.34
+2026-01-17,10,Direct Traffic,Direct,555,344,344,23,23,2541.54,6.69
+2026-01-17,2,Google Search - Non Brand,Google Ads,865,592,592,32,32,3010.84,5.41
+2026-01-17,3,Facebook Prospecting,Facebook Ads,492,391,391,10,10,815.12,2.56
+2026-01-17,4,Instagram Retargeting,Instagram Ads,591,412,412,20,20,2038.99,4.85
+2026-01-17,5,Email Winback,Email,1035,578,578,73,73,6262.2,12.63
+2026-01-17,6,Referral Rewards,Referral,550,298,298,48,48,4285.18,16.11
+2026-01-17,7,TikTok Awareness,TikTok Ads,229,184,184,0,0,0.0,0.0
+2026-01-17,8,LinkedIn B2B Trial,LinkedIn Ads,110,86,86,2,2,271.79,2.33
+2026-01-17,9,Organic Search,Organic,577,360,360,31,31,2552.15,8.61
+2026-01-18,1,Google Search - Brand Keywords,Google Ads,604,410,410,23,23,2586.86,5.61
+2026-01-18,10,Direct Traffic,Direct,460,287,287,23,23,1898.55,8.01
+2026-01-18,2,Google Search - Non Brand,Google Ads,959,647,647,37,37,3110.15,5.72
+2026-01-18,3,Facebook Prospecting,Facebook Ads,494,379,379,7,7,621.09,1.85
+2026-01-18,4,Instagram Retargeting,Instagram Ads,540,393,393,8,8,832.4,2.04
+2026-01-18,5,Email Winback,Email,1047,622,622,74,74,6541.83,11.9
+2026-01-18,6,Referral Rewards,Referral,806,417,417,80,80,7582.26,19.18
+2026-01-18,7,TikTok Awareness,TikTok Ads,523,435,435,2,2,113.26,0.46
+2026-01-18,8,LinkedIn B2B Trial,LinkedIn Ads,85,67,67,0,0,0.0,0.0
+2026-01-18,9,Organic Search,Organic,857,553,553,45,45,3661.5,8.14
+2026-01-19,1,Google Search - Brand Keywords,Google Ads,776,525,525,28,28,2364.17,5.33
+2026-01-19,10,Direct Traffic,Direct,731,458,458,38,38,3527.78,8.3
+2026-01-19,2,Google Search - Non Brand,Google Ads,1033,678,678,50,50,4272.7,7.37
+2026-01-19,3,Facebook Prospecting,Facebook Ads,600,471,471,8,8,622.02,1.7
+2026-01-19,4,Instagram Retargeting,Instagram Ads,674,485,485,17,17,1646.38,3.51
+2026-01-19,5,Email Winback,Email,1555,902,902,96,96,9358.21,10.64
+2026-01-19,6,Referral Rewards,Referral,668,383,383,55,55,4633.47,14.36
+2026-01-19,7,TikTok Awareness,TikTok Ads,405,329,329,2,2,86.6,0.61
+2026-01-19,8,LinkedIn B2B Trial,LinkedIn Ads,140,113,113,1,1,65.61,0.88
+2026-01-19,9,Organic Search,Organic,1412,906,906,57,57,5434.6,6.29
+2026-01-20,1,Google Search - Brand Keywords,Google Ads,957,639,639,39,39,3573.14,6.1
+2026-01-20,10,Direct Traffic,Direct,924,581,581,41,41,4111.72,7.06
+2026-01-20,2,Google Search - Non Brand,Google Ads,996,668,668,36,36,3116.77,5.39
+2026-01-20,3,Facebook Prospecting,Facebook Ads,917,710,710,15,15,1175.58,2.11
+2026-01-20,4,Instagram Retargeting,Instagram Ads,390,271,271,13,13,1025.89,4.8
+2026-01-20,5,Email Winback,Email,903,539,539,76,76,6538.7,14.1
+2026-01-20,6,Referral Rewards,Referral,851,461,461,73,73,6553.82,15.84
+2026-01-20,7,TikTok Awareness,TikTok Ads,724,611,611,4,4,530.09,0.65
+2026-01-20,8,LinkedIn B2B Trial,LinkedIn Ads,223,159,159,4,4,430.4,2.52
+2026-01-20,9,Organic Search,Organic,1043,670,670,55,55,5351.93,8.21
+2026-01-21,1,Google Search - Brand Keywords,Google Ads,1028,712,712,36,36,3583.76,5.06
+2026-01-21,10,Direct Traffic,Direct,809,523,523,45,45,4322.14,8.6
+2026-01-21,2,Google Search - Non Brand,Google Ads,873,599,599,34,34,2998.44,5.68
+2026-01-21,3,Facebook Prospecting,Facebook Ads,752,576,576,6,6,406.54,1.04
+2026-01-21,4,Instagram Retargeting,Instagram Ads,541,413,413,11,11,979.29,2.66
+2026-01-21,5,Email Winback,Email,990,581,581,60,60,5513.05,10.33
+2026-01-21,6,Referral Rewards,Referral,875,476,476,70,70,5639.29,14.71
+2026-01-21,7,TikTok Awareness,TikTok Ads,604,494,494,2,2,144.77,0.4
+2026-01-21,8,LinkedIn B2B Trial,LinkedIn Ads,168,131,131,1,1,66.92,0.76
+2026-01-21,9,Organic Search,Organic,1152,772,772,44,44,3576.72,5.7
+2026-01-22,1,Google Search - Brand Keywords,Google Ads,1772,1197,1197,75,75,5865.65,6.27
+2026-01-22,10,Direct Traffic,Direct,912,587,587,51,51,4333.21,8.69
+2026-01-22,2,Google Search - Non Brand,Google Ads,753,522,522,32,32,2646.12,6.13
+2026-01-22,3,Facebook Prospecting,Facebook Ads,568,445,445,13,13,1015.5,2.92
+2026-01-22,4,Instagram Retargeting,Instagram Ads,476,356,356,8,8,695.84,2.25
+2026-01-22,5,Email Winback,Email,1403,794,794,90,90,7778.46,11.34
+2026-01-22,6,Referral Rewards,Referral,930,524,524,68,68,6246.12,12.98
+2026-01-22,7,TikTok Awareness,TikTok Ads,501,404,404,3,3,345.61,0.74
+2026-01-22,8,LinkedIn B2B Trial,LinkedIn Ads,201,145,145,7,7,700.46,4.83
+2026-01-22,9,Organic Search,Organic,1368,873,873,72,72,6388.57,8.25
+2026-01-23,1,Google Search - Brand Keywords,Google Ads,661,461,461,33,33,3620.87,7.16
+2026-01-23,10,Direct Traffic,Direct,621,382,382,35,35,3277.79,9.16
+2026-01-23,2,Google Search - Non Brand,Google Ads,815,552,552,35,35,3581.42,6.34
+2026-01-23,3,Facebook Prospecting,Facebook Ads,450,353,353,8,8,607.33,2.27
+2026-01-23,4,Instagram Retargeting,Instagram Ads,321,233,233,10,10,1052.03,4.29
+2026-01-23,5,Email Winback,Email,705,409,409,58,58,4857.21,14.18
+2026-01-23,6,Referral Rewards,Referral,928,510,510,79,79,6600.95,15.49
+2026-01-23,7,TikTok Awareness,TikTok Ads,430,353,353,5,5,429.25,1.42
+2026-01-23,8,LinkedIn B2B Trial,LinkedIn Ads,145,113,113,2,2,196.59,1.77
+2026-01-23,9,Organic Search,Organic,791,538,538,37,37,3259.07,6.88
+2026-01-24,1,Google Search - Brand Keywords,Google Ads,817,562,562,36,36,3221.77,6.41
+2026-01-24,10,Direct Traffic,Direct,620,378,378,41,41,4058.47,10.85
+2026-01-24,2,Google Search - Non Brand,Google Ads,587,392,392,23,23,2102.86,5.87
+2026-01-24,3,Facebook Prospecting,Facebook Ads,349,268,268,10,10,843.41,3.73
+2026-01-24,4,Instagram Retargeting,Instagram Ads,541,395,395,14,14,1323.37,3.54
+2026-01-24,5,Email Winback,Email,798,462,462,53,53,5041.0,11.47
+2026-01-24,6,Referral Rewards,Referral,495,274,274,41,41,3673.16,14.96
+2026-01-24,7,TikTok Awareness,TikTok Ads,453,386,386,4,4,309.3,1.04
+2026-01-24,8,LinkedIn B2B Trial,LinkedIn Ads,112,96,96,0,0,0.0,0.0
+2026-01-24,9,Organic Search,Organic,756,503,503,22,22,1673.87,4.37
+2026-01-25,1,Google Search - Brand Keywords,Google Ads,1039,719,719,38,38,2998.59,5.29
+2026-01-25,10,Direct Traffic,Direct,607,379,379,31,31,2671.5,8.18
+2026-01-25,2,Google Search - Non Brand,Google Ads,603,404,404,28,28,2565.01,6.93
+2026-01-25,3,Facebook Prospecting,Facebook Ads,621,483,483,8,8,723.41,1.66
+2026-01-25,4,Instagram Retargeting,Instagram Ads,421,307,307,10,10,741.81,3.26
+2026-01-25,5,Email Winback,Email,965,561,561,76,76,7127.25,13.55
+2026-01-25,6,Referral Rewards,Referral,769,406,406,65,65,5219.28,16.01
+2026-01-25,7,TikTok Awareness,TikTok Ads,216,173,173,5,5,421.28,2.89
+2026-01-25,8,LinkedIn B2B Trial,LinkedIn Ads,122,94,94,2,2,239.15,2.13
+2026-01-25,9,Organic Search,Organic,1122,730,730,46,46,4232.36,6.3
+2026-01-26,1,Google Search - Brand Keywords,Google Ads,1037,711,711,34,34,2964.04,4.78
+2026-01-26,10,Direct Traffic,Direct,830,507,507,47,47,4351.87,9.27
+2026-01-26,2,Google Search - Non Brand,Google Ads,1601,1096,1096,52,52,4702.93,4.74
+2026-01-26,3,Facebook Prospecting,Facebook Ads,641,506,506,5,5,404.58,0.99
+2026-01-26,4,Instagram Retargeting,Instagram Ads,736,536,536,17,17,1938.49,3.17
+2026-01-26,5,Email Winback,Email,1413,803,803,103,103,9319.62,12.83
+2026-01-26,6,Referral Rewards,Referral,738,415,415,72,72,6619.0,17.35
+2026-01-26,7,TikTok Awareness,TikTok Ads,567,469,469,6,6,482.34,1.28
+2026-01-26,8,LinkedIn B2B Trial,LinkedIn Ads,204,156,156,2,2,163.66,1.28
+2026-01-26,9,Organic Search,Organic,1262,808,808,63,63,5322.16,7.8
+2026-01-27,1,Google Search - Brand Keywords,Google Ads,1088,743,743,39,39,3536.19,5.25
+2026-01-27,10,Direct Traffic,Direct,633,382,382,40,40,4270.46,10.47
+2026-01-27,2,Google Search - Non Brand,Google Ads,1164,811,811,55,55,5086.96,6.78
+2026-01-27,3,Facebook Prospecting,Facebook Ads,651,489,489,10,10,909.8,2.04
+2026-01-27,4,Instagram Retargeting,Instagram Ads,587,419,419,19,19,1736.75,4.53
+2026-01-27,5,Email Winback,Email,1291,765,765,97,97,9343.56,12.68
+2026-01-27,6,Referral Rewards,Referral,979,545,545,70,70,5917.88,12.84
+2026-01-27,7,TikTok Awareness,TikTok Ads,583,488,488,2,2,213.69,0.41
+2026-01-27,8,LinkedIn B2B Trial,LinkedIn Ads,156,121,121,4,4,273.4,3.31
+2026-01-27,9,Organic Search,Organic,1591,1020,1020,70,70,6427.02,6.86
+2026-01-28,1,Google Search - Brand Keywords,Google Ads,1017,731,731,31,31,2655.6,4.24
+2026-01-28,10,Direct Traffic,Direct,1117,714,714,46,46,4157.23,6.44
+2026-01-28,2,Google Search - Non Brand,Google Ads,962,654,654,43,43,3694.83,6.57
+2026-01-28,3,Facebook Prospecting,Facebook Ads,664,526,526,13,13,1187.69,2.47
+2026-01-28,4,Instagram Retargeting,Instagram Ads,483,340,340,14,14,1335.88,4.12
+2026-01-28,5,Email Winback,Email,684,401,401,58,58,4940.96,14.46
+2026-01-28,6,Referral Rewards,Referral,869,485,485,68,68,5701.6,14.02
+2026-01-28,7,TikTok Awareness,TikTok Ads,335,269,269,4,4,391.5,1.49
+2026-01-28,8,LinkedIn B2B Trial,LinkedIn Ads,169,128,128,2,2,93.76,1.56
+2026-01-28,9,Organic Search,Organic,942,614,614,55,55,4757.27,8.96
+2026-01-29,1,Google Search - Brand Keywords,Google Ads,1354,919,919,49,49,4325.19,5.33
+2026-01-29,10,Direct Traffic,Direct,619,393,393,39,39,3639.33,9.92
+2026-01-29,2,Google Search - Non Brand,Google Ads,1169,757,757,48,48,4559.19,6.34
+2026-01-29,3,Facebook Prospecting,Facebook Ads,972,760,760,14,14,1194.47,1.84
+2026-01-29,4,Instagram Retargeting,Instagram Ads,636,459,459,17,17,1696.11,3.7
+2026-01-29,5,Email Winback,Email,1301,741,741,98,98,8421.87,13.23
+2026-01-29,6,Referral Rewards,Referral,878,470,470,71,71,6676.26,15.11
+2026-01-29,7,TikTok Awareness,TikTok Ads,442,375,375,2,2,227.0,0.53
+2026-01-29,8,LinkedIn B2B Trial,LinkedIn Ads,144,110,110,4,4,343.64,3.64
+2026-01-29,9,Organic Search,Organic,1196,788,788,52,52,5287.49,6.6
+2026-01-30,1,Google Search - Brand Keywords,Google Ads,705,505,505,32,32,2562.85,6.34
+2026-01-30,10,Direct Traffic,Direct,564,359,359,25,25,2523.6,6.96
+2026-01-30,2,Google Search - Non Brand,Google Ads,623,428,428,29,29,2735.06,6.78
+2026-01-30,3,Facebook Prospecting,Facebook Ads,499,378,378,9,9,795.54,2.38
+2026-01-30,4,Instagram Retargeting,Instagram Ads,462,333,333,10,10,896.6,3.0
+2026-01-30,5,Email Winback,Email,658,381,381,55,55,5358.54,14.44
+2026-01-30,6,Referral Rewards,Referral,849,477,477,71,71,6332.86,14.88
+2026-01-30,7,TikTok Awareness,TikTok Ads,260,216,216,1,1,112.48,0.46
+2026-01-30,8,LinkedIn B2B Trial,LinkedIn Ads,114,88,88,3,3,254.79,3.41
+2026-01-30,9,Organic Search,Organic,1053,683,683,53,53,4850.66,7.76
+2026-01-31,1,Google Search - Brand Keywords,Google Ads,871,578,578,42,42,4177.09,7.27
+2026-01-31,10,Direct Traffic,Direct,546,353,353,29,29,2390.6,8.22
+2026-01-31,2,Google Search - Non Brand,Google Ads,964,649,649,36,36,3091.31,5.55
+2026-01-31,3,Facebook Prospecting,Facebook Ads,383,299,299,4,4,324.91,1.34
+2026-01-31,4,Instagram Retargeting,Instagram Ads,357,248,248,12,12,952.8,4.84
+2026-01-31,5,Email Winback,Email,888,521,521,61,61,5392.1,11.71
+2026-01-31,6,Referral Rewards,Referral,888,497,497,60,60,6013.08,12.07
+2026-01-31,7,TikTok Awareness,TikTok Ads,395,313,313,7,7,604.9,2.24
+2026-01-31,8,LinkedIn B2B Trial,LinkedIn Ads,144,103,103,2,2,99.87,1.94
+2026-01-31,9,Organic Search,Organic,1177,760,760,61,61,5397.02,8.03
+2026-02-01,1,Google Search - Brand Keywords,Google Ads,971,651,651,41,41,3295.9,6.3
+2026-02-01,10,Direct Traffic,Direct,731,473,473,31,31,2525.46,6.55
+2026-02-01,2,Google Search - Non Brand,Google Ads,1029,714,714,44,44,3695.92,6.16
+2026-02-01,3,Facebook Prospecting,Facebook Ads,454,346,346,11,11,769.31,3.18
+2026-02-01,4,Instagram Retargeting,Instagram Ads,572,413,413,19,19,1490.53,4.6
+2026-02-01,5,Email Winback,Email,1156,688,688,80,80,6959.09,11.63
+2026-02-01,6,Referral Rewards,Referral,698,393,393,54,54,4949.53,13.74
+2026-02-01,7,TikTok Awareness,TikTok Ads,188,164,164,1,1,53.72,0.61
+2026-02-01,8,LinkedIn B2B Trial,LinkedIn Ads,150,108,108,3,3,291.42,2.78
+2026-02-01,9,Organic Search,Organic,1016,679,679,50,50,4791.47,7.36
+2026-02-02,1,Google Search - Brand Keywords,Google Ads,1370,910,910,51,51,5076.06,5.6
+2026-02-02,10,Direct Traffic,Direct,736,451,451,41,41,3723.81,9.09
+2026-02-02,2,Google Search - Non Brand,Google Ads,1122,734,734,53,53,4897.48,7.22
+2026-02-02,3,Facebook Prospecting,Facebook Ads,512,409,409,5,5,495.1,1.22
+2026-02-02,4,Instagram Retargeting,Instagram Ads,593,431,431,19,19,1678.07,4.41
+2026-02-02,5,Email Winback,Email,1340,765,765,105,105,9717.37,13.73
+2026-02-02,6,Referral Rewards,Referral,838,501,501,64,64,6064.41,12.77
+2026-02-02,7,TikTok Awareness,TikTok Ads,552,435,435,4,4,374.26,0.92
+2026-02-02,8,LinkedIn B2B Trial,LinkedIn Ads,141,107,107,4,4,400.96,3.74
+2026-02-02,9,Organic Search,Organic,1485,940,940,79,79,6902.76,8.4
+2026-02-03,1,Google Search - Brand Keywords,Google Ads,1475,993,993,68,68,5941.96,6.85
+2026-02-03,10,Direct Traffic,Direct,802,472,472,58,58,5236.75,12.29
+2026-02-03,2,Google Search - Non Brand,Google Ads,1215,799,799,45,45,4085.12,5.63
+2026-02-03,3,Facebook Prospecting,Facebook Ads,708,548,548,14,14,1151.02,2.55
+2026-02-03,4,Instagram Retargeting,Instagram Ads,642,462,462,16,16,1562.73,3.46
+2026-02-03,5,Email Winback,Email,1299,731,731,121,121,11492.68,16.55
+2026-02-03,6,Referral Rewards,Referral,947,522,522,71,71,6813.95,13.6
+2026-02-03,7,TikTok Awareness,TikTok Ads,601,485,485,2,2,171.93,0.41
+2026-02-03,8,LinkedIn B2B Trial,LinkedIn Ads,153,121,121,3,3,324.51,2.48
+2026-02-03,9,Organic Search,Organic,981,662,662,47,47,4003.22,7.1
+2026-02-04,1,Google Search - Brand Keywords,Google Ads,1206,828,828,43,43,4187.77,5.19
+2026-02-04,10,Direct Traffic,Direct,748,461,461,45,45,4167.47,9.76
+2026-02-04,2,Google Search - Non Brand,Google Ads,830,567,567,45,45,4491.6,7.94
+2026-02-04,3,Facebook Prospecting,Facebook Ads,570,424,424,12,12,1241.98,2.83
+2026-02-04,4,Instagram Retargeting,Instagram Ads,771,540,540,24,24,2131.92,4.44
+2026-02-04,5,Email Winback,Email,1323,719,719,99,99,9129.48,13.77
+2026-02-04,6,Referral Rewards,Referral,985,535,535,82,82,7825.34,15.33
+2026-02-04,7,TikTok Awareness,TikTok Ads,632,526,526,3,3,223.97,0.57
+2026-02-04,8,LinkedIn B2B Trial,LinkedIn Ads,189,143,143,4,4,277.94,2.8
+2026-02-04,9,Organic Search,Organic,1003,654,654,46,46,4053.02,7.03
+2026-02-05,1,Google Search - Brand Keywords,Google Ads,956,647,647,42,42,3865.31,6.49
+2026-02-05,10,Direct Traffic,Direct,835,540,540,43,43,4032.16,7.96
+2026-02-05,2,Google Search - Non Brand,Google Ads,1073,720,720,37,37,3732.99,5.14
+2026-02-05,3,Facebook Prospecting,Facebook Ads,784,595,595,16,16,1213.49,2.69
+2026-02-05,4,Instagram Retargeting,Instagram Ads,693,484,484,24,24,1979.7,4.96
+2026-02-05,5,Email Winback,Email,1236,727,727,86,86,7981.97,11.83
+2026-02-05,6,Referral Rewards,Referral,707,390,390,61,61,5495.67,15.64
+2026-02-05,7,TikTok Awareness,TikTok Ads,601,505,505,5,5,464.88,0.99
+2026-02-05,8,LinkedIn B2B Trial,LinkedIn Ads,123,91,91,1,1,63.21,1.1
+2026-02-05,9,Organic Search,Organic,1122,748,748,46,46,4619.56,6.15
+2026-02-06,1,Google Search - Brand Keywords,Google Ads,868,593,593,31,31,3126.69,5.23
+2026-02-06,10,Direct Traffic,Direct,620,382,382,46,46,4783.59,12.04
+2026-02-06,2,Google Search - Non Brand,Google Ads,857,590,590,37,37,3436.18,6.27
+2026-02-06,3,Facebook Prospecting,Facebook Ads,329,258,258,1,1,94.21,0.39
+2026-02-06,4,Instagram Retargeting,Instagram Ads,447,313,313,12,12,1114.07,3.83
+2026-02-06,5,Email Winback,Email,996,576,576,73,73,6745.95,12.67
+2026-02-06,6,Referral Rewards,Referral,968,519,519,79,79,6794.16,15.22
+2026-02-06,7,TikTok Awareness,TikTok Ads,579,475,475,5,5,428.76,1.05
+2026-02-06,8,LinkedIn B2B Trial,LinkedIn Ads,167,117,117,4,4,310.33,3.42
+2026-02-06,9,Organic Search,Organic,919,610,610,42,42,4058.23,6.89
+2026-02-07,1,Google Search - Brand Keywords,Google Ads,987,707,707,27,27,2473.35,3.82
+2026-02-07,10,Direct Traffic,Direct,621,382,382,39,39,3398.64,10.21
+2026-02-07,2,Google Search - Non Brand,Google Ads,775,537,537,28,28,2918.49,5.21
+2026-02-07,3,Facebook Prospecting,Facebook Ads,561,430,430,9,9,738.8,2.09
+2026-02-07,4,Instagram Retargeting,Instagram Ads,455,335,335,14,14,1350.71,4.18
+2026-02-07,5,Email Winback,Email,782,455,455,62,62,5520.44,13.63
+2026-02-07,6,Referral Rewards,Referral,854,457,457,89,89,8164.2,19.47
+2026-02-07,7,TikTok Awareness,TikTok Ads,291,229,229,6,6,537.19,2.62
+2026-02-07,8,LinkedIn B2B Trial,LinkedIn Ads,141,97,97,4,4,348.44,4.12
+2026-02-07,9,Organic Search,Organic,1195,759,759,53,53,5475.63,6.98
+2026-02-08,1,Google Search - Brand Keywords,Google Ads,667,477,477,25,25,2131.58,5.24
+2026-02-08,10,Direct Traffic,Direct,711,449,449,37,37,3621.37,8.24
+2026-02-08,2,Google Search - Non Brand,Google Ads,756,512,512,28,28,2439.22,5.47
+2026-02-08,3,Facebook Prospecting,Facebook Ads,537,415,415,11,11,881.95,2.65
+2026-02-08,4,Instagram Retargeting,Instagram Ads,527,389,389,13,13,965.13,3.34
+2026-02-08,5,Email Winback,Email,799,479,479,51,51,4507.34,10.65
+2026-02-08,6,Referral Rewards,Referral,628,368,368,51,51,4819.51,13.86
+2026-02-08,7,TikTok Awareness,TikTok Ads,224,179,179,2,2,153.59,1.12
+2026-02-08,8,LinkedIn B2B Trial,LinkedIn Ads,123,94,94,3,3,230.19,3.19
+2026-02-08,9,Organic Search,Organic,762,486,486,35,35,2902.67,7.2
+2026-02-09,1,Google Search - Brand Keywords,Google Ads,633,438,438,25,25,2222.35,5.71
+2026-02-09,10,Direct Traffic,Direct,825,499,499,49,49,4605.58,9.82
+2026-02-09,2,Google Search - Non Brand,Google Ads,890,626,626,32,32,3234.63,5.11
+2026-02-09,3,Facebook Prospecting,Facebook Ads,644,489,489,11,11,1087.34,2.25
+2026-02-09,4,Instagram Retargeting,Instagram Ads,486,355,355,13,13,1061.86,3.66
+2026-02-09,5,Email Winback,Email,1134,660,660,79,79,7104.85,11.97
+2026-02-09,6,Referral Rewards,Referral,736,409,409,64,64,5886.92,15.65
+2026-02-09,7,TikTok Awareness,TikTok Ads,523,428,428,4,4,322.48,0.93
+2026-02-09,8,LinkedIn B2B Trial,LinkedIn Ads,182,139,139,3,3,324.15,2.16
+2026-02-09,9,Organic Search,Organic,1913,1231,1231,94,94,8785.18,7.64
+2026-02-10,1,Google Search - Brand Keywords,Google Ads,874,595,595,37,37,3602.48,6.22
+2026-02-10,10,Direct Traffic,Direct,710,438,438,42,42,3454.6,9.59
+2026-02-10,2,Google Search - Non Brand,Google Ads,943,646,646,39,39,3395.73,6.04
+2026-02-10,3,Facebook Prospecting,Facebook Ads,579,431,431,13,13,1035.54,3.02
+2026-02-10,4,Instagram Retargeting,Instagram Ads,743,532,532,20,20,1846.14,3.76
+2026-02-10,5,Email Winback,Email,963,564,564,76,76,6742.06,13.48
+2026-02-10,6,Referral Rewards,Referral,467,277,277,33,33,3412.31,11.91
+2026-02-10,7,TikTok Awareness,TikTok Ads,576,468,468,4,4,432.14,0.85
+2026-02-10,8,LinkedIn B2B Trial,LinkedIn Ads,210,154,154,7,7,610.35,4.55
+2026-02-10,9,Organic Search,Organic,1272,793,793,76,76,7184.38,9.58
+2026-02-11,1,Google Search - Brand Keywords,Google Ads,916,612,612,34,34,2868.05,5.56
+2026-02-11,10,Direct Traffic,Direct,1067,668,668,59,59,5036.24,8.83
+2026-02-11,2,Google Search - Non Brand,Google Ads,1131,763,763,45,45,4112.47,5.9
+2026-02-11,3,Facebook Prospecting,Facebook Ads,786,600,600,16,16,1552.02,2.67
+2026-02-11,4,Instagram Retargeting,Instagram Ads,809,593,593,19,19,1670.09,3.2
+2026-02-11,5,Email Winback,Email,1283,704,704,101,101,10430.28,14.35
+2026-02-11,6,Referral Rewards,Referral,732,428,428,56,56,5257.64,13.08
+2026-02-11,7,TikTok Awareness,TikTok Ads,402,319,319,3,3,267.91,0.94
+2026-02-11,8,LinkedIn B2B Trial,LinkedIn Ads,190,136,136,4,4,225.59,2.94
+2026-02-11,9,Organic Search,Organic,1004,654,654,46,46,3855.42,7.03
+2026-02-12,1,Google Search - Brand Keywords,Google Ads,1157,772,772,57,57,5319.45,7.38
+2026-02-12,10,Direct Traffic,Direct,1023,620,620,65,65,6506.44,10.48
+2026-02-12,2,Google Search - Non Brand,Google Ads,1101,743,743,47,47,4502.67,6.33
+2026-02-12,3,Facebook Prospecting,Facebook Ads,691,528,528,8,8,784.8,1.52
+2026-02-12,4,Instagram Retargeting,Instagram Ads,764,552,552,21,21,2213.7,3.8
+2026-02-12,5,Email Winback,Email,1105,643,643,81,81,7647.3,12.6
+2026-02-12,6,Referral Rewards,Referral,744,407,407,65,65,5819.88,15.97
+2026-02-12,7,TikTok Awareness,TikTok Ads,565,459,459,5,5,579.3,1.09
+2026-02-12,8,LinkedIn B2B Trial,LinkedIn Ads,82,68,68,3,3,184.63,4.41
+2026-02-12,9,Organic Search,Organic,1293,828,828,67,67,6493.32,8.09
+2026-02-13,1,Google Search - Brand Keywords,Google Ads,842,586,586,40,40,3600.7,6.83
+2026-02-13,10,Direct Traffic,Direct,481,296,296,36,36,3326.66,12.16
+2026-02-13,2,Google Search - Non Brand,Google Ads,620,427,427,24,24,2397.71,5.62
+2026-02-13,3,Facebook Prospecting,Facebook Ads,350,278,278,9,9,1008.87,3.24
+2026-02-13,4,Instagram Retargeting,Instagram Ads,455,320,320,15,15,1204.44,4.69
+2026-02-13,5,Email Winback,Email,1097,636,636,90,90,8565.84,14.15
+2026-02-13,6,Referral Rewards,Referral,338,197,197,32,32,2907.41,16.24
+2026-02-13,7,TikTok Awareness,TikTok Ads,197,164,164,0,0,0.0,0.0
+2026-02-13,8,LinkedIn B2B Trial,LinkedIn Ads,112,84,84,3,3,340.85,3.57
+2026-02-13,9,Organic Search,Organic,1377,892,892,62,62,5853.17,6.95
+2026-02-14,1,Google Search - Brand Keywords,Google Ads,714,480,480,38,38,3407.09,7.92
+2026-02-14,10,Direct Traffic,Direct,626,419,419,29,29,2988.6,6.92
+2026-02-14,2,Google Search - Non Brand,Google Ads,702,483,483,26,26,2500.33,5.38
+2026-02-14,3,Facebook Prospecting,Facebook Ads,406,305,305,8,8,793.92,2.62
+2026-02-14,4,Instagram Retargeting,Instagram Ads,377,262,262,10,10,1005.29,3.82
+2026-02-14,5,Email Winback,Email,1121,658,658,72,72,6217.39,10.94
+2026-02-14,6,Referral Rewards,Referral,874,487,487,65,65,5917.37,13.35
+2026-02-14,7,TikTok Awareness,TikTok Ads,574,481,481,3,3,253.08,0.62
+2026-02-14,8,LinkedIn B2B Trial,LinkedIn Ads,141,108,108,3,3,166.15,2.78
+2026-02-14,9,Organic Search,Organic,1171,741,741,57,57,5092.75,7.69
+2026-02-15,1,Google Search - Brand Keywords,Google Ads,865,581,581,30,30,2634.28,5.16
+2026-02-15,10,Direct Traffic,Direct,586,371,371,35,35,3504.31,9.43
+2026-02-15,2,Google Search - Non Brand,Google Ads,1108,765,765,40,40,3512.87,5.23
+2026-02-15,3,Facebook Prospecting,Facebook Ads,454,339,339,5,5,527.5,1.47
+2026-02-15,4,Instagram Retargeting,Instagram Ads,451,317,317,9,9,671.54,2.84
+2026-02-15,5,Email Winback,Email,717,415,415,57,57,5005.87,13.73
+2026-02-15,6,Referral Rewards,Referral,599,328,328,59,59,5224.45,17.99
+2026-02-15,7,TikTok Awareness,TikTok Ads,531,428,428,3,3,424.08,0.7
+2026-02-15,8,LinkedIn B2B Trial,LinkedIn Ads,197,147,147,5,5,470.95,3.4
+2026-02-15,9,Organic Search,Organic,985,637,637,51,51,4674.45,8.01
+2026-02-16,1,Google Search - Brand Keywords,Google Ads,771,519,519,31,31,2801.93,5.97
+2026-02-16,10,Direct Traffic,Direct,823,513,513,45,45,3669.8,8.77
+2026-02-16,2,Google Search - Non Brand,Google Ads,813,541,541,35,35,3212.61,6.47
+2026-02-16,3,Facebook Prospecting,Facebook Ads,594,469,469,6,6,451.0,1.28
+2026-02-16,4,Instagram Retargeting,Instagram Ads,486,353,353,14,14,1331.69,3.97
+2026-02-16,5,Email Winback,Email,1173,685,685,77,77,6614.97,11.24
+2026-02-16,6,Referral Rewards,Referral,1158,607,607,106,106,9075.45,17.46
+2026-02-16,7,TikTok Awareness,TikTok Ads,419,353,353,5,5,549.43,1.42
+2026-02-16,8,LinkedIn B2B Trial,LinkedIn Ads,150,119,119,2,2,79.88,1.68
+2026-02-16,9,Organic Search,Organic,1344,859,859,64,64,6078.98,7.45
+2026-02-17,1,Google Search - Brand Keywords,Google Ads,1247,884,884,40,40,3769.01,4.52
+2026-02-17,10,Direct Traffic,Direct,471,288,288,23,23,1705.1,7.99
+2026-02-17,2,Google Search - Non Brand,Google Ads,1365,975,975,53,53,4964.92,5.44
+2026-02-17,3,Facebook Prospecting,Facebook Ads,935,717,717,12,12,1050.92,1.67
+2026-02-17,4,Instagram Retargeting,Instagram Ads,590,433,433,12,12,1182.32,2.77
+2026-02-17,5,Email Winback,Email,1399,823,823,95,95,8871.89,11.54
+2026-02-17,6,Referral Rewards,Referral,887,477,477,82,82,7461.11,17.19
+2026-02-17,7,TikTok Awareness,TikTok Ads,696,555,555,6,6,517.17,1.08
+2026-02-17,8,LinkedIn B2B Trial,LinkedIn Ads,129,92,92,2,2,137.75,2.17
+2026-02-17,9,Organic Search,Organic,1246,818,818,50,50,4653.95,6.11
+2026-02-18,1,Google Search - Brand Keywords,Google Ads,1087,771,771,36,36,3143.95,4.67
+2026-02-18,10,Direct Traffic,Direct,487,314,314,36,36,3191.8,11.46
+2026-02-18,2,Google Search - Non Brand,Google Ads,1238,845,845,47,47,4224.9,5.56
+2026-02-18,3,Facebook Prospecting,Facebook Ads,1060,809,809,15,15,1231.0,1.85
+2026-02-18,4,Instagram Retargeting,Instagram Ads,544,388,388,14,14,1397.59,3.61
+2026-02-18,5,Email Winback,Email,1120,632,632,99,99,9034.49,15.66
+2026-02-18,6,Referral Rewards,Referral,1216,678,678,99,99,8194.85,14.6
+2026-02-18,7,TikTok Awareness,TikTok Ads,658,538,538,1,1,106.0,0.19
+2026-02-18,8,LinkedIn B2B Trial,LinkedIn Ads,127,98,98,0,0,0.0,0.0
+2026-02-18,9,Organic Search,Organic,1393,889,889,71,71,5848.18,7.99
+2026-02-19,1,Google Search - Brand Keywords,Google Ads,1248,829,829,53,53,5357.29,6.39
+2026-02-19,10,Direct Traffic,Direct,778,494,494,39,39,3658.58,7.89
+2026-02-19,2,Google Search - Non Brand,Google Ads,856,573,573,41,41,4045.96,7.16
+2026-02-19,3,Facebook Prospecting,Facebook Ads,655,503,503,12,12,1016.07,2.39
+2026-02-19,4,Instagram Retargeting,Instagram Ads,769,522,522,26,26,2365.42,4.98
+2026-02-19,5,Email Winback,Email,1293,740,740,91,91,8813.91,12.3
+2026-02-19,6,Referral Rewards,Referral,871,493,493,76,76,7027.07,15.42
+2026-02-19,7,TikTok Awareness,TikTok Ads,594,474,474,5,5,479.59,1.05
+2026-02-19,8,LinkedIn B2B Trial,LinkedIn Ads,144,115,115,1,1,53.23,0.87
+2026-02-19,9,Organic Search,Organic,925,618,618,45,45,4078.23,7.28
+2026-02-20,1,Google Search - Brand Keywords,Google Ads,810,561,561,36,36,3268.34,6.42
+2026-02-20,10,Direct Traffic,Direct,379,256,256,24,24,2034.58,9.38
+2026-02-20,2,Google Search - Non Brand,Google Ads,897,617,617,23,23,2009.1,3.73
+2026-02-20,3,Facebook Prospecting,Facebook Ads,376,286,286,8,8,590.11,2.8
+2026-02-20,4,Instagram Retargeting,Instagram Ads,516,359,359,22,22,1687.93,6.13
+2026-02-20,5,Email Winback,Email,723,435,435,65,65,5320.42,14.94
+2026-02-20,6,Referral Rewards,Referral,595,321,321,61,61,5932.2,19.0
+2026-02-20,7,TikTok Awareness,TikTok Ads,299,241,241,3,3,133.69,1.24
+2026-02-20,8,LinkedIn B2B Trial,LinkedIn Ads,112,77,77,4,4,251.99,5.19
+2026-02-20,9,Organic Search,Organic,1032,688,688,40,40,3761.43,5.81
+2026-02-21,1,Google Search - Brand Keywords,Google Ads,977,665,665,34,34,2397.77,5.11
+2026-02-21,10,Direct Traffic,Direct,761,467,467,37,37,3518.91,7.92
+2026-02-21,2,Google Search - Non Brand,Google Ads,941,638,638,36,36,3437.48,5.64
+2026-02-21,3,Facebook Prospecting,Facebook Ads,454,342,342,11,11,1023.81,3.22
+2026-02-21,4,Instagram Retargeting,Instagram Ads,607,421,421,22,22,1714.35,5.23
+2026-02-21,5,Email Winback,Email,890,490,490,76,76,6726.74,15.51
+2026-02-21,6,Referral Rewards,Referral,464,255,255,38,38,3748.52,14.9
+2026-02-21,7,TikTok Awareness,TikTok Ads,459,387,387,0,0,0.0,0.0
+2026-02-21,8,LinkedIn B2B Trial,LinkedIn Ads,116,83,83,4,4,249.05,4.82
+2026-02-21,9,Organic Search,Organic,730,469,469,47,47,3777.76,10.02
+2026-02-22,1,Google Search - Brand Keywords,Google Ads,806,569,569,32,32,2726.88,5.62
+2026-02-22,10,Direct Traffic,Direct,602,366,366,32,32,2971.36,8.74
+2026-02-22,2,Google Search - Non Brand,Google Ads,587,402,402,23,23,1685.55,5.72
+2026-02-22,3,Facebook Prospecting,Facebook Ads,441,334,334,5,5,392.52,1.5
+2026-02-22,4,Instagram Retargeting,Instagram Ads,406,288,288,15,15,1089.56,5.21
+2026-02-22,5,Email Winback,Email,933,550,550,58,58,5410.9,10.55
+2026-02-22,6,Referral Rewards,Referral,582,315,315,49,49,4582.82,15.56
+2026-02-22,7,TikTok Awareness,TikTok Ads,317,262,262,2,2,114.85,0.76
+2026-02-22,8,LinkedIn B2B Trial,LinkedIn Ads,144,105,105,5,5,493.53,4.76
+2026-02-22,9,Organic Search,Organic,681,456,456,31,31,3026.92,6.8
+2026-02-23,1,Google Search - Brand Keywords,Google Ads,773,513,513,30,30,2884.41,5.85
+2026-02-23,10,Direct Traffic,Direct,638,391,391,43,43,3559.2,11.0
+2026-02-23,2,Google Search - Non Brand,Google Ads,1008,691,691,38,38,3580.48,5.5
+2026-02-23,3,Facebook Prospecting,Facebook Ads,735,567,567,13,13,1157.09,2.29
+2026-02-23,4,Instagram Retargeting,Instagram Ads,578,416,416,14,14,1473.76,3.37
+2026-02-23,5,Email Winback,Email,1136,625,625,94,94,8122.93,15.04
+2026-02-23,6,Referral Rewards,Referral,1067,586,586,84,84,7170.42,14.33
+2026-02-23,7,TikTok Awareness,TikTok Ads,495,404,404,5,5,564.42,1.24
+2026-02-23,8,LinkedIn B2B Trial,LinkedIn Ads,155,116,116,3,3,281.78,2.59
+2026-02-23,9,Organic Search,Organic,1288,829,829,53,53,5213.96,6.39
+2026-02-24,1,Google Search - Brand Keywords,Google Ads,1129,784,784,42,42,3887.78,5.36
+2026-02-24,10,Direct Traffic,Direct,779,490,490,44,44,3827.99,8.98
+2026-02-24,2,Google Search - Non Brand,Google Ads,1218,826,826,47,47,4069.84,5.69
+2026-02-24,3,Facebook Prospecting,Facebook Ads,589,459,459,12,12,1005.45,2.61
+2026-02-24,4,Instagram Retargeting,Instagram Ads,530,396,396,9,9,1186.92,2.27
+2026-02-24,5,Email Winback,Email,1220,715,715,84,84,8341.01,11.75
+2026-02-24,6,Referral Rewards,Referral,733,409,409,61,61,5876.55,14.91
+2026-02-24,7,TikTok Awareness,TikTok Ads,495,398,398,4,4,358.91,1.01
+2026-02-24,8,LinkedIn B2B Trial,LinkedIn Ads,129,85,85,5,5,623.02,5.88
+2026-02-24,9,Organic Search,Organic,1068,695,695,52,52,4614.25,7.48
+2026-02-25,1,Google Search - Brand Keywords,Google Ads,1281,854,854,48,48,4559.58,5.62
+2026-02-25,10,Direct Traffic,Direct,732,447,447,40,40,4263.95,8.95
+2026-02-25,2,Google Search - Non Brand,Google Ads,1014,695,695,39,39,2978.8,5.61
+2026-02-25,3,Facebook Prospecting,Facebook Ads,531,410,410,10,10,959.48,2.44
+2026-02-25,4,Instagram Retargeting,Instagram Ads,923,655,655,25,25,2119.95,3.82
+2026-02-25,5,Email Winback,Email,1526,862,862,118,118,10816.42,13.69
+2026-02-25,6,Referral Rewards,Referral,831,454,454,65,65,5534.1,14.32
+2026-02-25,7,TikTok Awareness,TikTok Ads,501,411,411,4,4,386.62,0.97
+2026-02-25,8,LinkedIn B2B Trial,LinkedIn Ads,163,115,115,6,6,705.77,5.22
+2026-02-25,9,Organic Search,Organic,926,597,597,54,54,5286.31,9.05
+2026-02-26,1,Google Search - Brand Keywords,Google Ads,793,535,535,38,38,3271.36,7.1
+2026-02-26,10,Direct Traffic,Direct,886,574,574,46,46,3997.78,8.01
+2026-02-26,2,Google Search - Non Brand,Google Ads,1144,777,777,46,46,3999.74,5.92
+2026-02-26,3,Facebook Prospecting,Facebook Ads,631,516,516,5,5,479.22,0.97
+2026-02-26,4,Instagram Retargeting,Instagram Ads,631,460,460,14,14,1244.56,3.04
+2026-02-26,5,Email Winback,Email,938,545,545,79,79,6744.87,14.5
+2026-02-26,6,Referral Rewards,Referral,831,462,462,68,68,6263.96,14.72
+2026-02-26,7,TikTok Awareness,TikTok Ads,434,360,360,3,3,310.5,0.83
+2026-02-26,8,LinkedIn B2B Trial,LinkedIn Ads,186,134,134,5,5,345.99,3.73
+2026-02-26,9,Organic Search,Organic,1694,1077,1077,75,75,6744.83,6.96
+2026-02-27,1,Google Search - Brand Keywords,Google Ads,519,368,368,23,23,2349.2,6.25
+2026-02-27,10,Direct Traffic,Direct,526,329,329,28,28,1911.51,8.51
+2026-02-27,2,Google Search - Non Brand,Google Ads,807,515,515,33,33,2942.57,6.41
+2026-02-27,3,Facebook Prospecting,Facebook Ads,484,375,375,11,11,854.98,2.93
+2026-02-27,4,Instagram Retargeting,Instagram Ads,469,338,338,8,8,693.8,2.37
+2026-02-27,5,Email Winback,Email,1124,633,633,84,84,7723.47,13.27
+2026-02-27,6,Referral Rewards,Referral,585,318,318,54,54,5564.28,16.98
+2026-02-27,7,TikTok Awareness,TikTok Ads,419,338,338,8,8,804.72,2.37
+2026-02-27,8,LinkedIn B2B Trial,LinkedIn Ads,140,100,100,4,4,291.2,4.0
+2026-02-27,9,Organic Search,Organic,1056,678,678,63,63,5521.62,9.29
+2026-02-28,1,Google Search - Brand Keywords,Google Ads,1001,649,649,39,39,3428.53,6.01
+2026-02-28,10,Direct Traffic,Direct,583,349,349,39,39,3531.76,11.17
+2026-02-28,2,Google Search - Non Brand,Google Ads,723,498,498,23,23,2159.72,4.62
+2026-02-28,3,Facebook Prospecting,Facebook Ads,529,398,398,10,10,1115.91,2.51
+2026-02-28,4,Instagram Retargeting,Instagram Ads,444,326,326,12,12,887.86,3.68
+2026-02-28,5,Email Winback,Email,815,452,452,63,63,6285.29,13.94
+2026-02-28,6,Referral Rewards,Referral,901,502,502,68,68,6617.61,13.55
+2026-02-28,7,TikTok Awareness,TikTok Ads,357,305,305,1,1,130.19,0.33
+2026-02-28,8,LinkedIn B2B Trial,LinkedIn Ads,79,61,61,1,1,51.67,1.64
+2026-02-28,9,Organic Search,Organic,864,556,556,44,44,3838.67,7.91
+2026-03-01,1,Google Search - Brand Keywords,Google Ads,815,544,544,27,27,2533.3,4.96
+2026-03-01,10,Direct Traffic,Direct,541,341,341,30,30,2925.16,8.8
+2026-03-01,2,Google Search - Non Brand,Google Ads,1174,805,805,53,53,4469.66,6.58
+2026-03-01,3,Facebook Prospecting,Facebook Ads,444,344,344,6,6,592.95,1.74
+2026-03-01,4,Instagram Retargeting,Instagram Ads,568,406,406,13,13,1250.18,3.2
+2026-03-01,5,Email Winback,Email,562,325,325,48,48,4584.15,14.77
+2026-03-01,6,Referral Rewards,Referral,872,488,488,73,73,6272.33,14.96
+2026-03-01,7,TikTok Awareness,TikTok Ads,457,368,368,4,4,411.45,1.09
+2026-03-01,8,LinkedIn B2B Trial,LinkedIn Ads,129,94,94,1,1,116.56,1.06
+2026-03-01,9,Organic Search,Organic,632,416,416,27,27,2309.62,6.49
+2026-03-02,1,Google Search - Brand Keywords,Google Ads,1168,795,795,33,33,2928.27,4.15
+2026-03-02,10,Direct Traffic,Direct,725,458,458,45,45,4062.08,9.83
+2026-03-02,2,Google Search - Non Brand,Google Ads,1070,726,726,42,42,3414.86,5.79
+2026-03-02,3,Facebook Prospecting,Facebook Ads,705,552,552,8,8,667.06,1.45
+2026-03-02,4,Instagram Retargeting,Instagram Ads,509,357,357,20,20,1689.96,5.6
+2026-03-02,5,Email Winback,Email,1182,671,671,86,86,8340.2,12.82
+2026-03-02,6,Referral Rewards,Referral,861,470,470,78,78,7428.91,16.6
+2026-03-02,7,TikTok Awareness,TikTok Ads,563,477,477,4,4,363.31,0.84
+2026-03-02,8,LinkedIn B2B Trial,LinkedIn Ads,216,164,164,6,6,407.52,3.66
+2026-03-02,9,Organic Search,Organic,1292,835,835,64,64,5293.07,7.66
+2026-03-03,1,Google Search - Brand Keywords,Google Ads,1199,813,813,49,49,4616.73,6.03
+2026-03-03,10,Direct Traffic,Direct,814,509,509,46,46,4248.42,9.04
+2026-03-03,2,Google Search - Non Brand,Google Ads,1228,849,849,45,45,3889.75,5.3
+2026-03-03,3,Facebook Prospecting,Facebook Ads,729,563,563,15,15,1145.96,2.66
+2026-03-03,4,Instagram Retargeting,Instagram Ads,507,372,372,10,10,1330.42,2.69
+2026-03-03,5,Email Winback,Email,1007,562,562,81,81,7374.69,14.41
+2026-03-03,6,Referral Rewards,Referral,621,360,360,46,46,3833.63,12.78
+2026-03-03,7,TikTok Awareness,TikTok Ads,566,464,464,1,1,62.59,0.22
+2026-03-03,8,LinkedIn B2B Trial,LinkedIn Ads,173,129,129,2,2,90.6,1.55
+2026-03-03,9,Organic Search,Organic,1265,792,792,73,73,6531.46,9.22
+2026-03-04,1,Google Search - Brand Keywords,Google Ads,1087,730,730,45,45,4027.16,6.16
+2026-03-04,10,Direct Traffic,Direct,637,394,394,35,35,3324.42,8.88
+2026-03-04,2,Google Search - Non Brand,Google Ads,1332,889,889,63,63,5352.29,7.09
+2026-03-04,3,Facebook Prospecting,Facebook Ads,739,574,574,8,8,769.46,1.39
+2026-03-04,4,Instagram Retargeting,Instagram Ads,689,489,489,21,21,2014.23,4.29
+2026-03-04,5,Email Winback,Email,855,517,517,50,50,4346.83,9.67
+2026-03-04,6,Referral Rewards,Referral,772,409,409,73,73,7441.22,17.85
+2026-03-04,7,TikTok Awareness,TikTok Ads,486,390,390,6,6,588.4,1.54
+2026-03-04,8,LinkedIn B2B Trial,LinkedIn Ads,184,135,135,4,4,311.56,2.96
+2026-03-04,9,Organic Search,Organic,1023,668,668,46,46,4523.47,6.89
+2026-03-05,1,Google Search - Brand Keywords,Google Ads,1044,728,728,33,33,2897.66,4.53
+2026-03-05,10,Direct Traffic,Direct,825,510,510,53,53,4405.46,10.39
+2026-03-05,2,Google Search - Non Brand,Google Ads,799,545,545,35,35,3102.0,6.42
+2026-03-05,3,Facebook Prospecting,Facebook Ads,589,463,463,7,7,599.93,1.51
+2026-03-05,4,Instagram Retargeting,Instagram Ads,497,356,356,14,14,1172.93,3.93
+2026-03-05,5,Email Winback,Email,1240,712,712,89,89,7549.54,12.5
+2026-03-05,6,Referral Rewards,Referral,806,440,440,66,66,6582.61,15.0
+2026-03-05,7,TikTok Awareness,TikTok Ads,554,451,451,5,5,474.78,1.11
+2026-03-05,8,LinkedIn B2B Trial,LinkedIn Ads,198,152,152,0,0,0.0,0.0
+2026-03-05,9,Organic Search,Organic,693,456,456,37,37,3430.72,8.11
+2026-03-06,1,Google Search - Brand Keywords,Google Ads,880,602,602,44,44,3872.89,7.31
+2026-03-06,10,Direct Traffic,Direct,450,271,271,31,31,2713.09,11.44
+2026-03-06,2,Google Search - Non Brand,Google Ads,946,635,635,27,27,2620.8,4.25
+2026-03-06,3,Facebook Prospecting,Facebook Ads,441,330,330,7,7,714.12,2.12
+2026-03-06,4,Instagram Retargeting,Instagram Ads,393,294,294,6,6,509.69,2.04
+2026-03-06,5,Email Winback,Email,1016,556,556,74,74,6639.02,13.31
+2026-03-06,6,Referral Rewards,Referral,777,431,431,63,63,6031.4,14.62
+2026-03-06,7,TikTok Awareness,TikTok Ads,342,278,278,1,1,64.0,0.36
+2026-03-06,8,LinkedIn B2B Trial,LinkedIn Ads,113,82,82,4,4,440.7,4.88
+2026-03-06,9,Organic Search,Organic,722,457,457,40,40,3941.02,8.75
+2026-03-07,1,Google Search - Brand Keywords,Google Ads,941,651,651,31,31,3245.03,4.76
+2026-03-07,10,Direct Traffic,Direct,816,499,499,50,50,4373.85,10.02
+2026-03-07,2,Google Search - Non Brand,Google Ads,789,539,539,29,29,2425.81,5.38
+2026-03-07,3,Facebook Prospecting,Facebook Ads,522,396,396,8,8,893.29,2.02
+2026-03-07,4,Instagram Retargeting,Instagram Ads,469,344,344,13,13,1249.33,3.78
+2026-03-07,5,Email Winback,Email,933,508,508,88,88,8083.01,17.32
+2026-03-07,6,Referral Rewards,Referral,695,380,380,57,57,5421.21,15.0
+2026-03-07,7,TikTok Awareness,TikTok Ads,445,359,359,4,4,520.57,1.11
+2026-03-07,8,LinkedIn B2B Trial,LinkedIn Ads,127,96,96,2,2,148.44,2.08
+2026-03-07,9,Organic Search,Organic,858,554,554,42,42,3682.9,7.58
+2026-03-08,1,Google Search - Brand Keywords,Google Ads,777,521,521,32,32,2658.21,6.14
+2026-03-08,10,Direct Traffic,Direct,646,399,399,42,42,4219.13,10.53
+2026-03-08,2,Google Search - Non Brand,Google Ads,722,496,496,21,21,1828.57,4.23
+2026-03-08,3,Facebook Prospecting,Facebook Ads,497,382,382,9,9,780.59,2.36
+2026-03-08,4,Instagram Retargeting,Instagram Ads,434,314,314,11,11,869.04,3.5
+2026-03-08,5,Email Winback,Email,1122,640,640,88,88,8913.32,13.75
+2026-03-08,6,Referral Rewards,Referral,754,413,413,66,66,5940.37,15.98
+2026-03-08,7,TikTok Awareness,TikTok Ads,515,421,421,5,5,441.34,1.19
+2026-03-08,8,LinkedIn B2B Trial,LinkedIn Ads,119,88,88,1,1,85.9,1.14
+2026-03-08,9,Organic Search,Organic,884,553,553,42,42,3448.06,7.59
+2026-03-09,1,Google Search - Brand Keywords,Google Ads,1230,863,863,49,49,4391.22,5.68
+2026-03-09,10,Direct Traffic,Direct,723,444,444,42,42,3932.98,9.46
+2026-03-09,2,Google Search - Non Brand,Google Ads,1343,904,904,50,50,4470.86,5.53
+2026-03-09,3,Facebook Prospecting,Facebook Ads,601,464,464,8,8,821.45,1.72
+2026-03-09,4,Instagram Retargeting,Instagram Ads,647,470,470,17,17,1315.81,3.62
+2026-03-09,5,Email Winback,Email,1136,673,673,77,77,6902.81,11.44
+2026-03-09,6,Referral Rewards,Referral,828,455,455,70,70,6643.65,15.38
+2026-03-09,7,TikTok Awareness,TikTok Ads,560,454,454,6,6,596.52,1.32
+2026-03-09,8,LinkedIn B2B Trial,LinkedIn Ads,209,154,154,6,6,529.76,3.9
+2026-03-09,9,Organic Search,Organic,1383,883,883,77,77,6976.19,8.72
+2026-03-10,1,Google Search - Brand Keywords,Google Ads,1272,888,888,38,38,3406.46,4.28
+2026-03-10,10,Direct Traffic,Direct,786,502,502,36,36,3655.34,7.17
+2026-03-10,2,Google Search - Non Brand,Google Ads,784,535,535,36,36,3120.18,6.73
+2026-03-10,3,Facebook Prospecting,Facebook Ads,721,568,568,8,8,732.62,1.41
+2026-03-10,4,Instagram Retargeting,Instagram Ads,555,413,413,15,15,1335.94,3.63
+2026-03-10,5,Email Winback,Email,1894,1071,1071,124,124,11520.07,11.58
+2026-03-10,6,Referral Rewards,Referral,897,481,481,80,80,7766.4,16.63
+2026-03-10,7,TikTok Awareness,TikTok Ads,438,359,359,2,2,242.58,0.56
+2026-03-10,8,LinkedIn B2B Trial,LinkedIn Ads,245,176,176,6,6,402.27,3.41
+2026-03-10,9,Organic Search,Organic,1205,779,779,53,53,4857.77,6.8
+2026-03-11,1,Google Search - Brand Keywords,Google Ads,819,574,574,28,28,2543.3,4.88
+2026-03-11,10,Direct Traffic,Direct,589,373,373,30,30,2908.5,8.04
+2026-03-11,2,Google Search - Non Brand,Google Ads,1026,709,709,38,38,2940.81,5.36
+2026-03-11,3,Facebook Prospecting,Facebook Ads,666,499,499,15,15,1315.56,3.01
+2026-03-11,4,Instagram Retargeting,Instagram Ads,584,432,432,12,12,1188.56,2.78
+2026-03-11,5,Email Winback,Email,1061,625,625,97,97,8801.38,15.52
+2026-03-11,6,Referral Rewards,Referral,884,511,511,71,71,6672.32,13.89
+2026-03-11,7,TikTok Awareness,TikTok Ads,535,446,446,4,4,535.93,0.9
+2026-03-11,8,LinkedIn B2B Trial,LinkedIn Ads,186,140,140,4,4,418.37,2.86
+2026-03-11,9,Organic Search,Organic,1437,917,917,71,71,6597.19,7.74
+2026-03-12,1,Google Search - Brand Keywords,Google Ads,832,554,554,31,31,2727.7,5.6
+2026-03-12,10,Direct Traffic,Direct,816,495,495,47,47,4503.73,9.49
+2026-03-12,2,Google Search - Non Brand,Google Ads,1224,833,833,44,44,4013.21,5.28
+2026-03-12,3,Facebook Prospecting,Facebook Ads,710,539,539,16,16,1278.13,2.97
+2026-03-12,4,Instagram Retargeting,Instagram Ads,683,500,500,22,22,1851.24,4.4
+2026-03-12,5,Email Winback,Email,1256,728,728,95,95,8590.62,13.05
+2026-03-12,6,Referral Rewards,Referral,843,481,481,63,63,6310.75,13.1
+2026-03-12,7,TikTok Awareness,TikTok Ads,615,509,509,4,4,373.4,0.79
+2026-03-12,8,LinkedIn B2B Trial,LinkedIn Ads,131,100,100,5,5,336.32,5.0
+2026-03-12,9,Organic Search,Organic,1274,811,811,75,75,6822.94,9.25
+2026-03-13,1,Google Search - Brand Keywords,Google Ads,1192,819,819,48,48,4276.28,5.86
+2026-03-13,10,Direct Traffic,Direct,633,401,401,46,46,3954.73,11.47
+2026-03-13,2,Google Search - Non Brand,Google Ads,789,533,533,29,29,2581.14,5.44
+2026-03-13,3,Facebook Prospecting,Facebook Ads,659,509,509,6,6,560.03,1.18
+2026-03-13,4,Instagram Retargeting,Instagram Ads,548,396,396,14,14,1240.84,3.54
+2026-03-13,5,Email Winback,Email,1382,805,805,94,94,8209.54,11.68
+2026-03-13,6,Referral Rewards,Referral,631,336,336,57,57,5268.79,16.96
+2026-03-13,7,TikTok Awareness,TikTok Ads,394,334,334,3,3,288.49,0.9
+2026-03-13,8,LinkedIn B2B Trial,LinkedIn Ads,101,75,75,3,3,369.88,4.0
+2026-03-13,9,Organic Search,Organic,1126,736,736,57,57,5506.73,7.74
+2026-03-14,1,Google Search - Brand Keywords,Google Ads,745,501,501,31,31,2715.96,6.19
+2026-03-14,10,Direct Traffic,Direct,732,463,463,35,35,3201.32,7.56
+2026-03-14,2,Google Search - Non Brand,Google Ads,976,670,670,44,44,3506.4,6.57
+2026-03-14,3,Facebook Prospecting,Facebook Ads,550,418,418,9,9,1011.59,2.15
+2026-03-14,4,Instagram Retargeting,Instagram Ads,372,278,278,12,12,1106.08,4.32
+2026-03-14,5,Email Winback,Email,730,423,423,64,64,5640.51,15.13
+2026-03-14,6,Referral Rewards,Referral,791,422,422,71,71,6589.83,16.82
+2026-03-14,7,TikTok Awareness,TikTok Ads,452,367,367,4,4,442.42,1.09
+2026-03-14,8,LinkedIn B2B Trial,LinkedIn Ads,92,65,65,2,2,312.94,3.08
+2026-03-14,9,Organic Search,Organic,776,510,510,34,34,3062.97,6.67
+2026-03-15,1,Google Search - Brand Keywords,Google Ads,869,580,580,34,34,3247.01,5.86
+2026-03-15,10,Direct Traffic,Direct,579,346,346,39,39,3315.49,11.27
+2026-03-15,2,Google Search - Non Brand,Google Ads,916,620,620,41,41,3669.07,6.61
+2026-03-15,3,Facebook Prospecting,Facebook Ads,499,394,394,6,6,446.36,1.52
+2026-03-15,4,Instagram Retargeting,Instagram Ads,377,276,276,8,8,650.49,2.9
+2026-03-15,5,Email Winback,Email,993,590,590,75,75,6849.98,12.71
+2026-03-15,6,Referral Rewards,Referral,611,326,326,61,61,5577.98,18.71
+2026-03-15,7,TikTok Awareness,TikTok Ads,412,328,328,2,2,313.36,0.61
+2026-03-15,8,LinkedIn B2B Trial,LinkedIn Ads,154,121,121,3,3,361.67,2.48
+2026-03-15,9,Organic Search,Organic,913,578,578,48,48,4181.05,8.3
+2026-03-16,1,Google Search - Brand Keywords,Google Ads,1038,679,679,50,50,4665.05,7.36
+2026-03-16,10,Direct Traffic,Direct,682,417,417,45,45,3788.4,10.79
+2026-03-16,2,Google Search - Non Brand,Google Ads,865,593,593,34,34,3237.57,5.73
+2026-03-16,3,Facebook Prospecting,Facebook Ads,805,622,622,12,12,1142.87,1.93
+2026-03-16,4,Instagram Retargeting,Instagram Ads,648,456,456,18,18,1744.68,3.95
+2026-03-16,5,Email Winback,Email,1265,720,720,99,99,9073.68,13.75
+2026-03-16,6,Referral Rewards,Referral,763,413,413,59,59,5572.19,14.29
+2026-03-16,7,TikTok Awareness,TikTok Ads,465,369,369,5,5,398.79,1.36
+2026-03-16,8,LinkedIn B2B Trial,LinkedIn Ads,107,87,87,0,0,0.0,0.0
+2026-03-16,9,Organic Search,Organic,1151,739,739,50,50,4470.72,6.77
+2026-03-17,1,Google Search - Brand Keywords,Google Ads,941,632,632,50,50,4472.44,7.91
+2026-03-17,10,Direct Traffic,Direct,760,501,501,33,33,3157.03,6.59
+2026-03-17,2,Google Search - Non Brand,Google Ads,891,594,594,48,48,4257.0,8.08
+2026-03-17,3,Facebook Prospecting,Facebook Ads,660,511,511,6,6,497.2,1.17
+2026-03-17,4,Instagram Retargeting,Instagram Ads,445,325,325,18,18,1570.03,5.54
+2026-03-17,5,Email Winback,Email,1153,680,680,84,84,7726.58,12.35
+2026-03-17,6,Referral Rewards,Referral,1038,587,587,84,84,7874.56,14.31
+2026-03-17,7,TikTok Awareness,TikTok Ads,404,333,333,5,5,416.89,1.5
+2026-03-17,8,LinkedIn B2B Trial,LinkedIn Ads,177,123,123,6,6,475.33,4.88
+2026-03-17,9,Organic Search,Organic,684,439,439,42,42,3928.91,9.57
+2026-03-18,1,Google Search - Brand Keywords,Google Ads,1143,785,785,38,38,3165.87,4.84
+2026-03-18,10,Direct Traffic,Direct,922,579,579,56,56,5384.7,9.67
+2026-03-18,2,Google Search - Non Brand,Google Ads,1278,857,857,48,48,4569.36,5.6
+2026-03-18,3,Facebook Prospecting,Facebook Ads,947,734,734,10,10,793.81,1.36
+2026-03-18,4,Instagram Retargeting,Instagram Ads,561,409,409,14,14,1517.62,3.42
+2026-03-18,5,Email Winback,Email,1212,683,683,102,102,9340.54,14.93
+2026-03-18,6,Referral Rewards,Referral,1351,735,735,112,112,10495.11,15.24
+2026-03-18,7,TikTok Awareness,TikTok Ads,481,400,400,4,4,319.15,1.0
+2026-03-18,8,LinkedIn B2B Trial,LinkedIn Ads,118,85,85,4,4,380.14,4.71
+2026-03-18,9,Organic Search,Organic,1149,740,740,60,60,5489.38,8.11
+2026-03-19,1,Google Search - Brand Keywords,Google Ads,1181,820,820,41,41,3809.35,5.0
+2026-03-19,10,Direct Traffic,Direct,1049,625,625,66,66,6202.59,10.56
+2026-03-19,2,Google Search - Non Brand,Google Ads,1189,828,828,42,42,3547.16,5.07
+2026-03-19,3,Facebook Prospecting,Facebook Ads,716,555,555,14,14,1160.03,2.52
+2026-03-19,4,Instagram Retargeting,Instagram Ads,645,433,433,25,25,2418.36,5.77
+2026-03-19,5,Email Winback,Email,1318,770,770,94,94,8097.47,12.21
+2026-03-19,6,Referral Rewards,Referral,611,343,343,67,67,6005.2,19.53
+2026-03-19,7,TikTok Awareness,TikTok Ads,628,512,512,4,4,260.09,0.78
+2026-03-19,8,LinkedIn B2B Trial,LinkedIn Ads,123,96,96,1,1,149.15,1.04
+2026-03-19,9,Organic Search,Organic,1267,804,804,50,50,4419.24,6.22
+2026-03-20,1,Google Search - Brand Keywords,Google Ads,1063,710,710,52,52,4666.67,7.32
+2026-03-20,10,Direct Traffic,Direct,520,325,325,34,34,3013.89,10.46
+2026-03-20,2,Google Search - Non Brand,Google Ads,906,636,636,25,25,2134.65,3.93
+2026-03-20,3,Facebook Prospecting,Facebook Ads,483,356,356,12,12,1139.42,3.37
+2026-03-20,4,Instagram Retargeting,Instagram Ads,584,421,421,17,17,1497.64,4.04
+2026-03-20,5,Email Winback,Email,915,512,512,70,70,6106.24,13.67
+2026-03-20,6,Referral Rewards,Referral,468,267,267,32,32,3044.79,11.99
+2026-03-20,7,TikTok Awareness,TikTok Ads,632,508,508,3,3,257.12,0.59
+2026-03-20,8,LinkedIn B2B Trial,LinkedIn Ads,111,83,83,1,1,71.29,1.2
+2026-03-20,9,Organic Search,Organic,1531,999,999,71,71,6917.86,7.11
+2026-03-21,1,Google Search - Brand Keywords,Google Ads,779,520,520,44,44,4298.78,8.46
+2026-03-21,10,Direct Traffic,Direct,519,346,346,25,25,2140.61,7.23
+2026-03-21,2,Google Search - Non Brand,Google Ads,870,625,625,33,33,3112.09,5.28
+2026-03-21,3,Facebook Prospecting,Facebook Ads,522,388,388,11,11,714.87,2.84
+2026-03-21,4,Instagram Retargeting,Instagram Ads,428,298,298,11,11,880.64,3.69
+2026-03-21,5,Email Winback,Email,711,405,405,58,58,4763.99,14.32
+2026-03-21,6,Referral Rewards,Referral,428,233,233,40,40,3249.09,17.17
+2026-03-21,7,TikTok Awareness,TikTok Ads,484,402,402,2,2,194.79,0.5
+2026-03-21,8,LinkedIn B2B Trial,LinkedIn Ads,91,69,69,0,0,0.0,0.0
+2026-03-21,9,Organic Search,Organic,683,448,448,37,37,3402.74,8.26
+2026-03-22,1,Google Search - Brand Keywords,Google Ads,961,649,649,35,35,2696.04,5.39
+2026-03-22,10,Direct Traffic,Direct,524,345,345,30,30,2649.75,8.7
+2026-03-22,2,Google Search - Non Brand,Google Ads,654,465,465,17,17,1502.26,3.66
+2026-03-22,3,Facebook Prospecting,Facebook Ads,531,402,402,9,9,778.98,2.24
+2026-03-22,4,Instagram Retargeting,Instagram Ads,372,265,265,15,15,1557.85,5.66
+2026-03-22,5,Email Winback,Email,556,323,323,47,47,4047.25,14.55
+2026-03-22,6,Referral Rewards,Referral,735,404,404,50,50,4494.38,12.38
+2026-03-22,7,TikTok Awareness,TikTok Ads,281,232,232,3,3,324.66,1.29
+2026-03-22,8,LinkedIn B2B Trial,LinkedIn Ads,151,119,119,1,1,57.6,0.84
+2026-03-22,9,Organic Search,Organic,1159,726,726,61,61,5563.96,8.4
+2026-03-23,1,Google Search - Brand Keywords,Google Ads,1136,751,751,42,42,3480.67,5.59
+2026-03-23,10,Direct Traffic,Direct,484,305,305,18,18,1602.03,5.9
+2026-03-23,2,Google Search - Non Brand,Google Ads,1133,764,764,39,39,3603.05,5.1
+2026-03-23,3,Facebook Prospecting,Facebook Ads,663,500,500,11,11,856.12,2.2
+2026-03-23,4,Instagram Retargeting,Instagram Ads,587,434,434,7,7,641.2,1.61
+2026-03-23,5,Email Winback,Email,1081,614,614,77,77,7166.1,12.54
+2026-03-23,6,Referral Rewards,Referral,979,540,540,78,78,7226.82,14.44
+2026-03-23,7,TikTok Awareness,TikTok Ads,642,521,521,7,7,503.63,1.34
+2026-03-23,8,LinkedIn B2B Trial,LinkedIn Ads,181,135,135,3,3,163.73,2.22
+2026-03-23,9,Organic Search,Organic,1216,786,786,62,62,5435.21,7.89
+2026-03-24,1,Google Search - Brand Keywords,Google Ads,763,516,516,36,36,3032.79,6.98
+2026-03-24,10,Direct Traffic,Direct,964,577,577,59,59,5234.11,10.23
+2026-03-24,2,Google Search - Non Brand,Google Ads,862,589,589,36,36,3449.89,6.11
+2026-03-24,3,Facebook Prospecting,Facebook Ads,797,599,599,11,11,1328.01,1.84
+2026-03-24,4,Instagram Retargeting,Instagram Ads,585,418,418,15,15,1436.92,3.59
+2026-03-24,5,Email Winback,Email,1309,748,748,91,91,8613.6,12.17
+2026-03-24,6,Referral Rewards,Referral,604,334,334,56,56,5164.01,16.77
+2026-03-24,7,TikTok Awareness,TikTok Ads,516,430,430,4,4,317.88,0.93
+2026-03-24,8,LinkedIn B2B Trial,LinkedIn Ads,151,122,122,1,1,125.83,0.82
+2026-03-24,9,Organic Search,Organic,1200,766,766,55,55,4995.5,7.18
+2026-03-25,1,Google Search - Brand Keywords,Google Ads,1118,762,762,44,44,4268.48,5.77
+2026-03-25,10,Direct Traffic,Direct,934,581,581,54,54,5157.77,9.29
+2026-03-25,2,Google Search - Non Brand,Google Ads,1209,807,807,42,42,4093.86,5.2
+2026-03-25,3,Facebook Prospecting,Facebook Ads,489,378,378,8,8,751.31,2.12
+2026-03-25,4,Instagram Retargeting,Instagram Ads,709,518,518,17,17,1585.43,3.28
+2026-03-25,5,Email Winback,Email,1396,809,809,97,97,8724.45,11.99
+2026-03-25,6,Referral Rewards,Referral,1151,615,615,92,92,7530.25,14.96
+2026-03-25,7,TikTok Awareness,TikTok Ads,520,426,426,3,3,144.14,0.7
+2026-03-25,8,LinkedIn B2B Trial,LinkedIn Ads,206,150,150,4,4,231.98,2.67
+2026-03-25,9,Organic Search,Organic,1125,722,722,56,56,5475.64,7.76
+2026-03-26,1,Google Search - Brand Keywords,Google Ads,1506,1020,1020,61,61,5304.36,5.98
+2026-03-26,10,Direct Traffic,Direct,656,393,393,41,41,3336.59,10.43
+2026-03-26,2,Google Search - Non Brand,Google Ads,1140,762,762,44,44,3792.33,5.77
+2026-03-26,3,Facebook Prospecting,Facebook Ads,672,521,521,9,9,873.74,1.73
+2026-03-26,4,Instagram Retargeting,Instagram Ads,676,488,488,22,22,2080.39,4.51
+2026-03-26,5,Email Winback,Email,1248,725,725,99,99,8737.25,13.66
+2026-03-26,6,Referral Rewards,Referral,917,487,487,93,93,8635.29,19.1
+2026-03-26,7,TikTok Awareness,TikTok Ads,617,497,497,4,4,368.37,0.8
+2026-03-26,8,LinkedIn B2B Trial,LinkedIn Ads,156,119,119,2,2,183.63,1.68
+2026-03-26,9,Organic Search,Organic,1177,751,751,51,51,4076.02,6.79
+2026-03-27,1,Google Search - Brand Keywords,Google Ads,709,470,470,31,31,2940.38,6.6
+2026-03-27,10,Direct Traffic,Direct,683,438,438,37,37,3402.48,8.45
+2026-03-27,2,Google Search - Non Brand,Google Ads,625,431,431,28,28,2546.81,6.5
+2026-03-27,3,Facebook Prospecting,Facebook Ads,402,321,321,6,6,688.82,1.87
+2026-03-27,4,Instagram Retargeting,Instagram Ads,586,450,450,13,13,1158.26,2.89
+2026-03-27,5,Email Winback,Email,1367,794,794,100,100,8915.23,12.59
+2026-03-27,6,Referral Rewards,Referral,565,323,323,45,45,3436.37,13.93
+2026-03-27,7,TikTok Awareness,TikTok Ads,380,304,304,1,1,73.59,0.33
+2026-03-27,8,LinkedIn B2B Trial,LinkedIn Ads,157,118,118,1,1,166.96,0.85
+2026-03-27,9,Organic Search,Organic,978,633,633,49,49,4796.18,7.74
+2026-03-28,1,Google Search - Brand Keywords,Google Ads,804,536,536,35,35,3375.95,6.53
+2026-03-28,10,Direct Traffic,Direct,614,385,385,30,30,2638.56,7.79
+2026-03-28,2,Google Search - Non Brand,Google Ads,962,666,666,42,42,3920.08,6.31
+2026-03-28,3,Facebook Prospecting,Facebook Ads,662,508,508,10,10,959.84,1.97
+2026-03-28,4,Instagram Retargeting,Instagram Ads,467,343,343,15,15,1670.63,4.37
+2026-03-28,5,Email Winback,Email,1145,641,641,104,104,9928.51,16.22
+2026-03-28,6,Referral Rewards,Referral,700,379,379,48,48,4336.5,12.66
+2026-03-28,7,TikTok Awareness,TikTok Ads,359,289,289,2,2,193.85,0.69
+2026-03-28,8,LinkedIn B2B Trial,LinkedIn Ads,171,113,113,6,6,688.03,5.31
+2026-03-28,9,Organic Search,Organic,936,611,611,48,48,4381.68,7.86
+2026-03-29,1,Google Search - Brand Keywords,Google Ads,752,525,525,31,31,2510.27,5.9
+2026-03-29,10,Direct Traffic,Direct,621,381,381,43,43,3442.34,11.29
+2026-03-29,2,Google Search - Non Brand,Google Ads,596,399,399,19,19,1942.68,4.76
+2026-03-29,3,Facebook Prospecting,Facebook Ads,651,499,499,13,13,1079.75,2.61
+2026-03-29,4,Instagram Retargeting,Instagram Ads,589,402,402,20,20,1622.24,4.98
+2026-03-29,5,Email Winback,Email,1080,619,619,87,87,8025.95,14.05
+2026-03-29,6,Referral Rewards,Referral,815,454,454,56,56,4609.98,12.33
+2026-03-29,7,TikTok Awareness,TikTok Ads,363,292,292,2,2,197.64,0.68
+2026-03-29,8,LinkedIn B2B Trial,LinkedIn Ads,110,76,76,2,2,270.09,2.63
+2026-03-29,9,Organic Search,Organic,1279,829,829,60,60,5344.69,7.24
+2026-03-30,1,Google Search - Brand Keywords,Google Ads,1095,728,728,46,46,3732.75,6.32
+2026-03-30,10,Direct Traffic,Direct,678,434,434,32,32,2814.33,7.37
+2026-03-30,2,Google Search - Non Brand,Google Ads,1112,779,779,37,37,3426.01,4.75
+2026-03-30,3,Facebook Prospecting,Facebook Ads,703,553,553,11,11,1063.18,1.99
+2026-03-30,4,Instagram Retargeting,Instagram Ads,630,444,444,17,17,1671.36,3.83
+2026-03-30,5,Email Winback,Email,1130,670,670,70,70,6462.99,10.45
+2026-03-30,6,Referral Rewards,Referral,794,451,451,58,58,5181.1,12.86
+2026-03-30,7,TikTok Awareness,TikTok Ads,523,444,444,2,2,158.91,0.45
+2026-03-30,8,LinkedIn B2B Trial,LinkedIn Ads,140,105,105,2,2,287.82,1.9
+2026-03-30,9,Organic Search,Organic,1278,823,823,72,72,5975.41,8.75
+2026-03-31,1,Google Search - Brand Keywords,Google Ads,1424,991,991,56,56,5258.24,5.65
+2026-03-31,10,Direct Traffic,Direct,808,506,506,40,40,3378.81,7.91
+2026-03-31,2,Google Search - Non Brand,Google Ads,1079,747,747,40,40,3575.01,5.35
+2026-03-31,3,Facebook Prospecting,Facebook Ads,812,634,634,11,11,965.83,1.74
+2026-03-31,4,Instagram Retargeting,Instagram Ads,749,545,545,15,15,1207.26,2.75
+2026-03-31,5,Email Winback,Email,1201,677,677,101,101,8385.98,14.92
+2026-03-31,6,Referral Rewards,Referral,657,352,352,68,68,6321.09,19.32
+2026-03-31,7,TikTok Awareness,TikTok Ads,436,347,347,3,3,175.83,0.86
+2026-03-31,8,LinkedIn B2B Trial,LinkedIn Ads,135,99,99,3,3,209.27,3.03
+2026-03-31,9,Organic Search,Organic,1717,1061,1061,88,88,7576.64,8.29
+2026-04-01,1,Google Search - Brand Keywords,Google Ads,25,15,15,9,9,885.1,60.0
+2026-04-01,10,Direct Traffic,Direct,14,11,11,6,6,692.8,54.55
+2026-04-01,2,Google Search - Non Brand,Google Ads,29,19,19,9,9,919.64,47.37
+2026-04-01,3,Facebook Prospecting,Facebook Ads,15,12,12,1,1,37.82,8.33
+2026-04-01,4,Instagram Retargeting,Instagram Ads,12,12,12,1,1,47.58,8.33
+2026-04-01,5,Email Winback,Email,32,20,20,10,10,700.15,50.0
+2026-04-01,6,Referral Rewards,Referral,24,16,16,10,10,1076.84,62.5
+2026-04-01,7,TikTok Awareness,TikTok Ads,4,4,4,0,0,0.0,0.0
+2026-04-01,8,LinkedIn B2B Trial,LinkedIn Ads,5,4,4,1,1,97.53,25.0
+2026-04-01,9,Organic Search,Organic,46,33,33,14,14,1463.39,42.42
